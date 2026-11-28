@@ -1,0 +1,7 @@
+Task,Version,Features,DistinctGroups,SharedGroups,TrainRowsInSharedGroups,ValidationRowsInSharedGroups,ValidationOverlapPct
+regression,Original,19,43057,574,2159,1565,13.869195320808224
+regression,Proposed,16,42851,619,2243,1624,14.392059553349876
+classification,Original,19,43057,574,2159,1565,13.869195320808224
+classification,Proposed,16,42851,619,2243,1624,14.392059553349876
+clustering,Original,10,26601,3122,12708,5757,51.0191421481744
+clustering,Proposed,8,20159,3359,21999,7801,69.13328606876993

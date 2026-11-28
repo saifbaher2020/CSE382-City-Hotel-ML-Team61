@@ -1,0 +1,32 @@
+Feature,DataType,MissingValues,RegressionRole,ClassificationRole,ClusteringRole,Reason
+IsCanceled,int64,0,Excluded,Target,Excluded,Classification target; not an input feature
+LeadTime,int64,0,Input,Input,Input,Candidate booking-time feature; timing assumptions remain provisional
+ArrivalDateYear,int64,0,Input,Input,Excluded,Candidate booking-time feature; timing assumptions remain provisional
+ArrivalDateMonth,str,0,Input,Input,Excluded,Candidate booking-time feature; timing assumptions remain provisional
+ArrivalDateWeekNumber,int64,0,Input,Input,Excluded,Candidate booking-time feature; timing assumptions remain provisional
+ArrivalDateDayOfMonth,int64,0,Input,Input,Excluded,Candidate booking-time feature; timing assumptions remain provisional
+StaysInWeekendNights,int64,0,Input,Input,Input,Candidate booking-time feature; timing assumptions remain provisional
+StaysInWeekNights,int64,0,Input,Input,Input,Candidate booking-time feature; timing assumptions remain provisional
+Adults,int64,0,Input,Input,Input,Candidate booking-time feature; timing assumptions remain provisional
+Children,float64,4,Input,Input,Input,Candidate booking-time feature; timing assumptions remain provisional
+Babies,int64,0,Input,Input,Input,Candidate booking-time feature; timing assumptions remain provisional
+Meal,str,0,Input,Input,Input,Candidate booking-time feature; timing assumptions remain provisional
+Country,str,24,Input,Input,Excluded,Candidate booking-time feature; timing assumptions remain provisional
+MarketSegment,str,0,Input,Input,Input,Candidate booking-time feature; timing assumptions remain provisional
+DistributionChannel,str,0,Input,Input,Excluded,Candidate booking-time feature; timing assumptions remain provisional
+IsRepeatedGuest,int64,0,Input,Input,Excluded,Candidate booking-time feature; timing assumptions remain provisional
+PreviousCancellations,int64,0,Input,Input,Excluded,Candidate booking-time feature; timing assumptions remain provisional
+PreviousBookingsNotCanceled,int64,0,Input,Input,Excluded,Candidate booking-time feature; timing assumptions remain provisional
+ReservedRoomType,str,0,Input,Input,Input,Candidate booking-time feature; timing assumptions remain provisional
+AssignedRoomType,str,0,Excluded,Excluded,Excluded,Room assignment may occur after reservation
+BookingChanges,int64,0,Excluded,Excluded,Excluded,May include changes made after reservation
+DepositType,str,0,Excluded,Excluded,Excluded,Excluded after leakage review: booking-time value cannot be established reliably from the dataset
+Agent,str,0,Excluded,Excluded,Excluded,Identifier omitted from initial baseline
+Company,str,0,Excluded,Excluded,Excluded,Identifier omitted from initial baseline
+DaysInWaitingList,int64,0,Excluded,Excluded,Excluded,May reflect post-reservation information
+CustomerType,str,0,Input,Input,Input,Candidate booking-time feature; timing assumptions remain provisional
+ADR,float64,0,Target,Excluded,Excluded,Regression target; excluded from other initial tasks
+RequiredCarParkingSpaces,int64,0,Excluded,Excluded,Excluded,Timing of requests requires verification
+TotalOfSpecialRequests,int64,0,Excluded,Excluded,Excluded,May reflect requests added later
+ReservationStatus,str,0,Excluded,Excluded,Excluded,Reveals final reservation outcome
+ReservationStatusDate,str,0,Excluded,Excluded,Excluded,Date associated with final reservation status

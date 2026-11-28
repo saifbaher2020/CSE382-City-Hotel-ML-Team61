@@ -1,0 +1,4 @@
+Task,OriginalFeatures,PreparedFeatures,DepositTypeExcluded,FeatureListsMatch,VerificationPassed
+regression,19,211,True,True,True
+classification,19,211,True,True,True
+clustering,10,30,True,True,True

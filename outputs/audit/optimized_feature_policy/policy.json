@@ -1,0 +1,59 @@
+{
+  "features": {
+    "regression": [
+      "LeadTime",
+      "ArrivalDateYear",
+      "ArrivalDateMonth",
+      "ArrivalDateWeekNumber",
+      "ArrivalDateDayOfMonth",
+      "StaysInWeekendNights",
+      "StaysInWeekNights",
+      "Adults",
+      "Children",
+      "Babies",
+      "Meal",
+      "Country",
+      "MarketSegment",
+      "DistributionChannel",
+      "ReservedRoomType",
+      "CustomerType",
+      "AgentCategory"
+    ],
+    "classification": [
+      "LeadTime",
+      "ArrivalDateYear",
+      "ArrivalDateMonth",
+      "ArrivalDateWeekNumber",
+      "ArrivalDateDayOfMonth",
+      "StaysInWeekendNights",
+      "StaysInWeekNights",
+      "Adults",
+      "Children",
+      "Babies",
+      "Meal",
+      "Country",
+      "MarketSegment",
+      "DistributionChannel",
+      "ReservedRoomType",
+      "CustomerType",
+      "HasCompany",
+      "AgentCategory"
+    ],
+    "clustering": [
+      "LeadTime",
+      "StaysInWeekendNights",
+      "StaysInWeekNights",
+      "Adults",
+      "Children",
+      "Babies",
+      "Meal",
+      "ReservedRoomType"
+    ]
+  },
+  "regression_target": "log1p ADR; inverse expm1",
+  "classification_class_weight": "balanced",
+  "classification_threshold": 0.5,
+  "retain_duplicates": true,
+  "booking_time_assumption": "Agent and Company presence must be available at inference; source snapshot timing not independently verified",
+  "dummy_regression_target": "original ADR arithmetic mean"
+}

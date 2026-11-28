@@ -1,0 +1,5 @@
+Version,Geometry,Rows,SilhouetteScore,DaviesBouldinIndex
+Original,Own preprocessor,2000,0.16626853925768847,1.6342062605220773
+Original,Common cleaned preprocessor,2000,0.16405226148414648,1.6453274022035689
+Cleaned,Own preprocessor,2000,0.09553543209047378,2.540328643070071
+Cleaned,Common cleaned preprocessor,2000,0.09553543209047378,2.540328643070071

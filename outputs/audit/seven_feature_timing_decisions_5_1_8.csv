@@ -1,0 +1,8 @@
+Feature,Decision,TimingConfirmed
+DepositType,Exclude,False
+IsRepeatedGuest,Keep,False
+PreviousCancellations,Keep - provisional,False
+PreviousBookingsNotCanceled,Keep - provisional,False
+MarketSegment,Keep - provisional,False
+DistributionChannel,Keep - provisional,False
+CustomerType,Keep - provisional,False

@@ -1,0 +1,20 @@
+[
+  "LeadTime",
+  "ArrivalDateYear",
+  "ArrivalDateMonth",
+  "ArrivalDateWeekNumber",
+  "ArrivalDateDayOfMonth",
+  "StaysInWeekendNights",
+  "StaysInWeekNights",
+  "Adults",
+  "Children",
+  "Babies",
+  "Meal",
+  "Country",
+  "MarketSegment",
+  "DistributionChannel",
+  "ReservedRoomType",
+  "CustomerType",
+  "HasCompany",
+  "AgentCategory"
+]

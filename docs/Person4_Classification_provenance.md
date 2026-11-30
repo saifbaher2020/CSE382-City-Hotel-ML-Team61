@@ -1,0 +1,3 @@
+# Person4_Classification
+
+Existing source and numerical evidence copied from Team 61 project archive Project (2)(3).zip, with setup/packaging adaptations. Plots in baseline figures, where present, were regenerated from archived predictions or profiles during packaging, not from fresh training. Original history remains separately preserved; do not claim reused code or results as personal original work. Record actual review, tests, improvements and authorship in your own contribution. Packages are cumulative; clone the repository and integrate only the files relevant to your role. Shared experiment dependencies are in Person 2.

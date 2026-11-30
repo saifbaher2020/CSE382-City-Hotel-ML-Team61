@@ -1,0 +1,2 @@
+Model,TrainingRows,Features,PreparedFeatures,TrainingSeconds,Rows,K,SilhouetteScore,DaviesBouldinIndex,Inertia
+minibatch_kmeans,56354,8,17,0.23679590000028838,2000,3,0.1554216523418342,1.9461512086907433,308634.9990266229

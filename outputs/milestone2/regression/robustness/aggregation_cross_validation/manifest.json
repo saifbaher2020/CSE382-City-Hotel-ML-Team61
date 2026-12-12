@@ -1,0 +1,30 @@
+{
+  "data_hash": "0c8bfab24a24d53cda25cad01f569664b5405b31519fb561fed0e96062d92e8a",
+  "source_hashes": {
+    "robust_aggregation_cv.py": "d8c99e9ee064d59bac53d80fd715a5339132b21ab0a16c81785c084e9d280ba2",
+    "optimized_pipeline.py": "1f64f089d5a6f3d8d078a95a51aec26bffbd67f9417c11ccb21f12d0921906d7",
+    "modeling_pipeline.py": "213c7d325beb9bd50f3ef77ea644d804cd1696fd142e7f4e0d034ca29b9fac88",
+    "preprocessor.py": "3d06e5cfd1f03d034af89cf61dc48b4fc6ceda6ed2a9ff90349c24e2321298d8"
+  },
+  "rf_parameters": {
+    "n_estimators": 300,
+    "max_depth": null,
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": 0.6,
+    "criterion": "squared_error",
+    "random_state": 42,
+    "n_jobs": 8
+  },
+  "methods": [
+    "Original_Mean",
+    "Median",
+    "Trimmed_Mean_10",
+    "Trimmed_Mean_20",
+    "Winsorized_Mean_10"
+  ],
+  "folds": 5,
+  "sklearn_version": "1.9.1",
+  "numpy_version": "2.5.4",
+  "pandas_version": "3.1.0"
+}

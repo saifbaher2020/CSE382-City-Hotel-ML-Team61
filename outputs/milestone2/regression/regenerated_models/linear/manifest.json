@@ -1,0 +1,18 @@
+{
+    "Model": "linear",
+    "Parameters": {
+        "fit_intercept": true,
+        "tol": 1e-06
+    },
+    "LogTarget": true,
+    "PredictionMethod": "Nonnegative clipping",
+    "SourceConfig": "outputs\\milestone2\\regression\\tuning\\linear_regression\\best_config.json",
+    "SourceConfigSHA256": "48448f68644dbfcd172fe45cc8295268789c45ae6a5394d514c6c107c6451962",
+    "ModelSHA256": "2190f8f85c0e83faec3c47c80308b5c31d1508eab6e9bc7fde0882edec3b1eb3",
+    "HyperparameterSearchPerformed": false,
+    "TestEvaluated": false,
+    "TrainingTargetCapped": false,
+    "ADR5400Removed": false,
+    "ActualDevice": "cpu",
+    "Verification": "PASS"
+}

@@ -1,0 +1,19 @@
+Algorithm,Parameter,Importance,Status
+Random Forest,max_depth,0.9292228794168823,Estimated fANOVA
+Random Forest,log_target,0.03030113382184351,Estimated fANOVA
+Random Forest,max_features,0.02105433659370615,Estimated fANOVA
+Random Forest,n_estimators,0.009238627525692936,Estimated fANOVA
+Random Forest,min_samples_leaf,0.006028734549661656,Estimated fANOVA
+Random Forest,min_samples_split,0.004154288092213424,Estimated fANOVA
+XGBoost,log_target,0.4600845030112314,Estimated fANOVA
+XGBoost,max_depth,0.16457951091950668,Estimated fANOVA
+XGBoost,colsample_bytree,0.11636759229401614,Estimated fANOVA
+XGBoost,gamma,0.08455941387825643,Estimated fANOVA
+XGBoost,reg_alpha,0.061766738132938655,Estimated fANOVA
+XGBoost,learning_rate,0.037804607879741235,Estimated fANOVA
+XGBoost,min_child_weight,0.022646961753704724,Estimated fANOVA
+XGBoost,reg_lambda,0.0188625571446405,Estimated fANOVA
+XGBoost,n_estimators,0.018308027272951083,Estimated fANOVA
+XGBoost,subsample,0.015020087713013082,Estimated fANOVA
+Ridge,alpha,0.8807143897935099,Estimated fANOVA
+Ridge,log_target,0.11928561020649009,Estimated fANOVA

@@ -1,0 +1,2 @@
+Model,Device,ModelFileSizeMiB,LoadingSeconds,RAMBeforeLoadingMiB,RAMAfterLoadingMiB,LoadingRAMIncreaseMiB
+Linear Regression,CPU,0.006833076477050781,0.005604099999800383,169.5546875,169.62890625,0.07421875

@@ -1,0 +1,68 @@
+{
+    "files": {
+        "data\\H2.csv": "6796f5b9b2b9e7281662b29730fc2880f8e614107d0d14d09be2ede1a6e605a4",
+        "outputs\\splits\\split_assignments.csv": "5ac04ffb7b59d4c90d8b0e0088780e21780e032a33d36712107d851bf532efc2",
+        "outputs\\audit\\modeling_eligibility.csv": "a9649dcb5242c9253e0f9637d255c3da5ed0a788c5a499ad1bcc96105cb751d0",
+        "outputs\\audit\\final_feature_policy\\regression_features.txt": "2361ef8ccd4bc1359639a82bc610eeb39678b90121f13ec5dc19e609dfa0382b",
+        "src\\preprocessing\\modeling_pipeline.py": "213c7d325beb9bd50f3ef77ea644d804cd1696fd142e7f4e0d034ca29b9fac88",
+        "src\\preprocessing\\optimized_pipeline.py": "1f64f089d5a6f3d8d078a95a51aec26bffbd67f9417c11ccb21f12d0921906d7",
+        "src\\preprocessing\\preprocessor.py": "3d06e5cfd1f03d034af89cf61dc48b4fc6ceda6ed2a9ff90349c24e2321298d8",
+        "outputs\\milestone2\\regression\\tuning\\random_forest\\rf_optuna_pipeline.joblib": "553c7dbf5358c4a5bf2f748f403e5a9cc4e2547ee85f1f0a4bd0e0af85d836c6",
+        "outputs\\milestone2\\regression\\tuning\\random_forest\\validation_metrics.csv": "dd74a59863638ecaf3d8e04c36b4b08e0037a2458df964ff0a9c70bcd64ea7c5",
+        "outputs\\milestone2\\regression\\tuning\\random_forest\\validation_predictions.csv": "042d8fadaa2924aa774f72c791dad2b942899b69f5e6ed90ddf0c023534bd2f1",
+        "src\\experiments\\regression_robustness\\target_treatment_experiment.py": "722365756a2b629c50aec24b908fa01f9ea0380323a0deee398cdb0788f6beb7"
+    },
+    "experiments": [
+        {
+            "id": "original",
+            "name": "Original ADR",
+            "treatment": "original"
+        },
+        {
+            "id": "log_target",
+            "name": "Log Target",
+            "treatment": "log"
+        },
+        {
+            "id": "cap_99",
+            "name": "Cap 99%",
+            "treatment": "cap",
+            "quantile": 0.99
+        },
+        {
+            "id": "cap_999",
+            "name": "Cap 99.9%",
+            "treatment": "cap",
+            "quantile": 0.999
+        },
+        {
+            "id": "exclude_5400",
+            "name": "Exclude ADR 5400",
+            "treatment": "exclude"
+        },
+        {
+            "id": "regularized",
+            "name": "Regularized RF",
+            "treatment": "original",
+            "overrides": {
+                "max_depth": 25,
+                "min_samples_leaf": 5,
+                "min_samples_split": 10
+            }
+        }
+    ],
+    "base_hyperparameters": {
+        "n_estimators": 300,
+        "max_depth": null,
+        "min_samples_split": 2,
+        "min_samples_leaf": 1,
+        "max_features": 0.6,
+        "random_state": 42,
+        "n_jobs": 8
+    },
+    "sklearn_version": "1.9.1",
+    "numpy_version": "2.5.4",
+    "pandas_version": "3.1.0",
+    "evaluation_scope": "development only",
+    "independent_test_already_evaluated": true
+}

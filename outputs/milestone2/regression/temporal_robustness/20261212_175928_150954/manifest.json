@@ -1,0 +1,17 @@
+{
+  "status": "COMPLETE",
+  "experiments": 17,
+  "total_estimator_fits": 21,
+  "total_training_seconds": 372.08028540000123,
+  "protected_files_verified": 8,
+  "selected_candidates": {
+    "random_forest": "random_forest",
+    "xgboost": "xgboost"
+  },
+  "original_artifacts_changed": false,
+  "test_inference": false,
+  "hyperparameter_search": false,
+  "confirmation_previously_inspected": true,
+  "minimum_improvement": 0.02,
+  "ordinary_mae_tolerance": 0.02
+}

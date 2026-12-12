@@ -1,0 +1,4 @@
+Algorithm,Technique,OriginalEvaluation,FinalEvaluation,OriginalTestMAE,FinalTestMAE,OriginalTestRMSE,FinalTestRMSE,OriginalErrorsAbove500,FinalErrorsAbove500,OriginalNegativePredictions,FinalNegativePredictions,MAEReductionPct
+Linear Regression,Nonnegative clipping; log target retained,Original independent test,Historical predictions postprocessed,14.231529332245696,14.231348757677967,20.6955881514434,20.695491987389683,0,0,14,0,0.0012688345961502027
+Random Forest,Median tree aggregation,Original independent test,Post-test robustness assessment,14.048209862290998,7.041905354099648,85.1076490642899,15.343551660444156,65,0,0,0,49.873290453882454
+XGBoost,"Pseudo-Huber loss, slope 20, and nonnegative clipping",Original independent test,Post-test robustness assessment,10.46422048426303,7.459084342008966,36.09421179937886,13.76026278153863,0,0,29,0,28.718203585001287

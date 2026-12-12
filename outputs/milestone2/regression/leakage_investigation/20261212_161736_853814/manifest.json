@@ -1,0 +1,43 @@
+{
+  "status": "COMPLETE",
+  "training_fits": 24,
+  "full_features": [
+    "LeadTime",
+    "ArrivalDateYear",
+    "ArrivalDateMonth",
+    "ArrivalDateWeekNumber",
+    "ArrivalDateDayOfMonth",
+    "StaysInWeekendNights",
+    "StaysInWeekNights",
+    "Adults",
+    "Children",
+    "Babies",
+    "Meal",
+    "Country",
+    "MarketSegment",
+    "DistributionChannel",
+    "ReservedRoomType",
+    "CustomerType",
+    "AgentCategory"
+  ],
+  "reduced_features": [
+    "LeadTime",
+    "ArrivalDateYear",
+    "ArrivalDateMonth",
+    "ArrivalDateWeekNumber",
+    "ArrivalDateDayOfMonth",
+    "StaysInWeekendNights",
+    "StaysInWeekNights",
+    "Adults",
+    "Children",
+    "Babies",
+    "Meal",
+    "Country",
+    "ReservedRoomType"
+  ],
+  "chronological_cutoff": "2017-01-01",
+  "device_requested": "cuda",
+  "official_artifacts_unchanged": true,
+  "test_inference": false,
+  "hyperparameter_search": false
+}

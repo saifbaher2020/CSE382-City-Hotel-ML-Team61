@@ -1,0 +1,96 @@
+{
+    "task": "regression",
+    "target": "ADR",
+    "selected_model_id": "rf_optuna",
+    "selected_model": "Tuned Random Forest",
+    "selection_metric": "MAE",
+    "validation_mae": 8.022,
+    "mean_grouped_cv_mae": 8.677,
+    "grouped_cv_mae_std": 0.3532,
+    "training_rows": 56354,
+    "validation_rows": 11284,
+    "training_policy": "Original training partition only",
+    "pca_enabled": false,
+    "log_target": false,
+    "hyperparameters": {
+        "n_estimators": 300,
+        "max_depth": null,
+        "min_samples_split": 2,
+        "min_samples_leaf": 1,
+        "max_features": 0.6,
+        "random_state": 42,
+        "n_jobs": 8
+    },
+    "retraining": false,
+    "test_used_for_model_selection": false,
+    "test_eligibility_rule": "Exclude zero guests or zero nights, using the existing development-data rule",
+    "dataset_sha256": "6796f5b9b2b9e7281662b29730fc2880f8e614107d0d14d09be2ede1a6e605a4",
+    "split_sha256": "5ac04ffb7b59d4c90d8b0e0088780e21780e032a33d36712107d851bf532efc2",
+    "models": [
+        {
+            "ModelID": "m1_dummy",
+            "PipelinePath": "outputs\\milestone1\\baselines\\regression\\dummy_pipeline.joblib",
+            "SHA256": "c15a913ac61e213bc604ee966ec9217a4c60aaa3fc610692801e33f20be203ca"
+        },
+        {
+            "ModelID": "m1_linear",
+            "PipelinePath": "outputs\\milestone1\\baselines\\regression\\linear_regression_pipeline.joblib",
+            "SHA256": "7e5807c80317328c7bf795ca974cd4589433e1f4af65d3a43ccccc1b1ec6d67f"
+        },
+        {
+            "ModelID": "m2_dummy",
+            "PipelinePath": "outputs\\milestone2\\optimized_baselines\\regression\\dummy_pipeline.joblib",
+            "SHA256": "93661ef906264f6420b1be88e91fd454191e9431154f1e0584740378d618f8f1"
+        },
+        {
+            "ModelID": "m2_linear",
+            "PipelinePath": "outputs\\milestone2\\optimized_baselines\\regression\\linear_regression_pipeline.joblib",
+            "SHA256": "44bed73a6d0514b9c0c7396ad0d57e8a36a3e94462ab9cac3283c4c93c7d0bf7"
+        },
+        {
+            "ModelID": "rf_raw",
+            "PipelinePath": "outputs\\milestone2\\regression\\baselines\\random_forest\\rf_raw_pipeline.joblib",
+            "SHA256": "62f3fc867919ab349f63beaabd14a608e9eced44171de719400e291cac9f61e5"
+        },
+        {
+            "ModelID": "rf_log",
+            "PipelinePath": "outputs\\milestone2\\regression\\baselines\\random_forest\\rf_log_pipeline.joblib",
+            "SHA256": "f801ac04e8e621d9621bafdaaa4d2160a47dfc8aa475f83b92acda65f27c9417"
+        },
+        {
+            "ModelID": "rf_optuna",
+            "PipelinePath": "outputs\\milestone2\\regression\\tuning\\random_forest\\rf_optuna_pipeline.joblib",
+            "SHA256": "553c7dbf5358c4a5bf2f748f403e5a9cc4e2547ee85f1f0a4bd0e0af85d836c6"
+        },
+        {
+            "ModelID": "xgb_raw",
+            "PipelinePath": "outputs\\milestone2\\regression\\baselines\\xgboost\\xgb_raw_pipeline.joblib",
+            "SHA256": "0318da0fa4826391226d67718d72d160890373a14b76a58c78f7238a6651ae00"
+        },
+        {
+            "ModelID": "xgb_log",
+            "PipelinePath": "outputs\\milestone2\\regression\\baselines\\xgboost\\xgb_log_pipeline.joblib",
+            "SHA256": "b290488897b4bd878478c1908c972d1b69ca1fc79247625002a3b49d4a0f4f58"
+        },
+        {
+            "ModelID": "xgb_optuna",
+            "PipelinePath": "outputs\\milestone2\\regression\\tuning\\xgboost\\xgb_optuna_pipeline.joblib",
+            "SHA256": "851daff3aa2fd175fe2221362803b29734d54f2a5890542112637f2abb53808d"
+        },
+        {
+            "ModelID": "ridge_raw",
+            "PipelinePath": "outputs\\milestone2\\regression\\baselines\\ridge\\ridge_raw_pipeline.joblib",
+            "SHA256": "2c66cc786ca1816b92e7df993309c75c4d63c7325373f4b8bd63cdaf20839f3d"
+        },
+        {
+            "ModelID": "ridge_log",
+            "PipelinePath": "outputs\\milestone2\\regression\\baselines\\ridge\\ridge_log_pipeline.joblib",
+            "SHA256": "5c119233b30368c30efbdd942b09f966102fbbcb0319d77502368fefe2a529f4"
+        },
+        {
+            "ModelID": "ridge_optuna",
+            "PipelinePath": "outputs\\milestone2\\regression\\tuning\\ridge\\ridge_optuna_pipeline.joblib",
+            "SHA256": "7f20912f02f78985a56663b688b8f7b7523d3d0fe93874aa619c52ec6a0a58be"
+        }
+    ]
+}

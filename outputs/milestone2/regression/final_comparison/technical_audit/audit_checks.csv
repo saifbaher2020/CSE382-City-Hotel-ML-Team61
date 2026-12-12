@@ -1,0 +1,298 @@
+Check,Status
+Linear Regression artifact,PASS
+Random Forest artifact,PASS
+XGBoost artifact,PASS
+Source: src\data\audit_missing_values.py,PASS
+Source: src\data\feature_audit.py,PASS
+Source: src\data\professional_eda.py,PASS
+Source: src\data\visualize_verified_missing.py,PASS
+Source: src\evaluation\linear_regression_verification.py,PASS
+Source: src\evaluation\regression_duplicate_diagnostic.py,PASS
+Source: src\evaluation\regression_evaluation.py,PASS
+Source: src\evaluation\regression_final_comparison.py,PASS
+Source: src\evaluation\regression_final_efficiency.py,PASS
+Source: src\evaluation\regression_final_test.py,PASS
+Source: src\evaluation\regression_outlier_diagnostics.py,PASS
+Source: src\evaluation\regression_revised_test.py,PASS
+Source: src\evaluation\visualize_classification.py,PASS
+Source: src\evaluation\visualize_clustering.py,PASS
+Source: src\evaluation\visualize_regression.py,PASS
+Source: src\experiments\adr_sensitivity_experiment.py,PASS
+Source: src\experiments\agent_feature_experiment.py,PASS
+Source: src\experiments\class_balancing_experiment.py,PASS
+Source: src\experiments\combined_feature_experiment.py,PASS
+Source: src\experiments\company_feature_experiment.py,PASS
+Source: src\experiments\duplicate_sensitivity_experiment.py,PASS
+Source: src\experiments\final_configuration_confirmation.py,PASS
+Source: src\experiments\grouped_verification_experiment.py,PASS
+Source: src\features\feature_sensitivity.py,PASS
+Source: src\features\finalize_feature_policy.py,PASS
+Source: src\inference\regression_predictor.py,PASS
+Source: src\preprocessing\clean_data.py,PASS
+Source: src\preprocessing\encode_categories.py,PASS
+Source: src\preprocessing\handle_missing_values.py,PASS
+Source: src\preprocessing\modeling_pipeline.py,PASS
+Source: src\preprocessing\optimized_pipeline.py,PASS
+Source: src\preprocessing\preprocessor.py,PASS
+Source: src\preprocessing\scale_features.py,PASS
+Source: src\preprocessing\split_data.py,PASS
+Source: src\preprocessing\train_final_baselines.py,PASS
+Source: src\preprocessing\visualize_splits.py,PASS
+Source: src\reproduction\regenerate_regression_models.py,PASS
+Source: src\reproduction\update_documentation.py,PASS
+Source: src\experiments\regression_robustness\adr_outlier_investigation.py,PASS
+Source: src\experiments\regression_robustness\linear_efficiency_benchmark.py,PASS
+Source: src\experiments\regression_robustness\rf_efficiency_benchmark.py,PASS
+Source: src\experiments\regression_robustness\robustness_cross_validation.py,PASS
+Source: src\experiments\regression_robustness\robust_aggregation_cv.py,PASS
+Source: src\experiments\regression_robustness\robust_leaf2_cv.py,PASS
+Source: src\experiments\regression_robustness\robust_rf_aggregation.py,PASS
+Source: src\experiments\regression_robustness\robust_rf_training.py,PASS
+Source: src\experiments\regression_robustness\robust_xgb_cv.py,PASS
+Source: src\experiments\regression_robustness\robust_xgb_training.py,PASS
+Source: src\experiments\regression_robustness\target_treatment_experiment.py,PASS
+Source: src\experiments\regression_robustness\xgb_efficiency_benchmark.py,PASS
+Source: src\models\classification\baselines\classification_baseline.py,PASS
+Source: src\models\clustering\baselines\clustering_baseline.py,PASS
+Source: src\models\regression\baselines\random_forest_baseline.py,PASS
+Source: src\models\regression\baselines\regression_baseline.py,PASS
+Source: src\models\regression\baselines\xgboost_baseline.py,PASS
+Source: src\models\regression\tuning\linear_regression_grid_search.py,PASS
+Source: src\models\regression\tuning\random_forest_optuna.py,PASS
+Source: src\models\regression\tuning\xgboost_optuna.py,PASS
+Source: tests\test_regression_inference.py,PASS
+Original dataset hash,PASS
+Original split hash,PASS
+Linear grid configurations,PASS
+Linear CV runs,PASS
+RF completed trials,PASS
+XGB completed trials,PASS
+baseline_vs_tuned.csv: three models,PASS
+validation_results.csv: three models,PASS
+cross_validation.csv: three models,PASS
+final_model_test_summary.csv: three models,PASS
+efficiency_comparison.csv: three models,PASS
+accuracy_efficiency_tradeoff.csv: three models,PASS
+Validation rows,PASS
+Test rows,PASS
+Five CV folds,PASS
+Nonnegative predictions,PASS
+Random Forest lowest CV MAE,PASS
+Linear Regression: final MAE,PASS
+Random Forest: final MAE,PASS
+XGBoost: final MAE,PASS
+Linear same-feature comparison,PASS
+Same feature count,PASS
+Linear CV improvement verified,PASS
+Linear equivalent baseline and tuned model,PASS
+Correct Linear robustness label,PASS
+Three reproduced models,PASS
+All regeneration checks passed,PASS
+linear: regeneration passed,PASS
+linear: no test evaluation,PASS
+linear: reproduction metrics retained,PASS
+linear: reproduction predictions retained,PASS
+linear: regeneration configuration hash,PASS
+linear: archived regenerated model hash,PASS
+linear: redundant active binary removed,PASS
+random_forest: regeneration passed,PASS
+random_forest: no test evaluation,PASS
+random_forest: reproduction metrics retained,PASS
+random_forest: reproduction predictions retained,PASS
+random_forest: regeneration configuration hash,PASS
+random_forest: archived regenerated model hash,PASS
+random_forest: redundant active binary removed,PASS
+xgboost: regeneration passed,PASS
+xgboost: no test evaluation,PASS
+xgboost: reproduction metrics retained,PASS
+xgboost: reproduction predictions retained,PASS
+xgboost: regeneration configuration hash,PASS
+xgboost: archived regenerated model hash,PASS
+xgboost: redundant active binary removed,PASS
+49 inference checks recorded,PASS
+All inference checks passed,PASS
+Seen validation bookings,PASS
+Unseen validation bookings,PASS
+Diagnostic: no training,PASS
+Diagnostic: no test inference,PASS
+Diagnostic: model selection unchanged,PASS
+Primary model,PASS
+ADR 5400 retained,PASS
+No permanent target capping,PASS
+Efficiency complete,PASS
+Revised test labeled non-independent,PASS
+Complete latency comparison,PASS
+All measured latency values positive,PASS
+Source hash: outputs\milestone2\regression\comparison\all_models_metrics.csv,PASS
+Source hash: outputs\milestone2\regression\final_linear_verification\final_metrics.csv,PASS
+Source hash: outputs\milestone2\regression\robustness\aggregation\comparison.csv,PASS
+Source hash: outputs\milestone2\regression\robustness\xgb_efficiency_benchmark\accuracy_verification.csv,PASS
+Source hash: outputs\milestone2\regression\tuning\linear_regression\grid_results.csv,PASS
+Source hash: outputs\milestone2\regression\tuning\linear_regression\best_config.json,PASS
+Source hash: outputs\milestone2\regression\robustness\aggregation_cross_validation\cv_summary.csv,PASS
+Source hash: outputs\milestone2\regression\robustness\xgb_cross_validation\cv_summary.csv,PASS
+Source hash: outputs\milestone2\regression\tuning\random_forest\best_config.json,PASS
+Source hash: outputs\milestone2\regression\robustness\robust_xgb_training\XGB_Huber_20\config.json,PASS
+Source hash: outputs\milestone2\regression\tuning\random_forest\manifest.json,PASS
+Source hash: outputs\milestone2\regression\tuning\xgboost\manifest.json,PASS
+Source hash: outputs\milestone2\regression\tuning\xgboost\best_config.json,PASS
+Source hash: outputs\milestone2\regression\final_test\test_metrics.csv,PASS
+Source hash: outputs\milestone2\regression\final_test\evaluation_complete.json,PASS
+Source hash: outputs\milestone2\regression\revised_test\evaluation_complete.json,PASS
+Source hash: outputs\milestone2\regression\revised_test\all_test_predictions.csv,PASS
+Source hash: outputs\milestone2\regression\final_linear_verification\historical_test_comparison.csv,PASS
+Source hash: outputs\milestone2\regression\tuning\linear_regression\outlier_influence.csv,PASS
+Source hash: outputs\milestone2\regression\revised_test\original_65_affected_bookings.csv,PASS
+Source hash: outputs\milestone2\regression\robustness\rf_efficiency_benchmark\model_resources.csv,PASS
+Source hash: outputs\milestone2\regression\robustness\xgb_efficiency_benchmark\model_resources.csv,PASS
+Source hash: outputs\milestone2\regression\robustness\xgb_efficiency_benchmark\rf_xgb_comparison.csv,PASS
+Source hash: outputs\milestone2\regression\robustness\linear_efficiency_benchmark\model_resources.csv,PASS
+Source hash: outputs\milestone2\regression\robustness\linear_efficiency_benchmark\inference_benchmark.csv,PASS
+Source hash: outputs\milestone2\regression\robustness\rf_efficiency_benchmark\inference_benchmark.csv,PASS
+Source hash: outputs\milestone2\regression\robustness\xgb_efficiency_benchmark\inference_benchmark.csv,PASS
+Source hash: outputs\milestone2\regression\robustness\linear_efficiency_benchmark\accuracy_verification.csv,PASS
+Source hash: outputs\milestone2\regression\final_comparison\final_model_test_summary.csv,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\random_forest_smoke\metrics.csv,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\random_forest_smoke\rf_log_config.json,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\random_forest_smoke\rf_log_pipeline.joblib,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\random_forest_smoke\rf_log_predictions.csv,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\random_forest_smoke\rf_raw_config.json,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\random_forest_smoke\rf_raw_pipeline.joblib,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\random_forest_smoke\rf_raw_predictions.csv,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\random_forest_optuna_smoke\best_config.json,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\random_forest_optuna_smoke\fold_checkpoint.json,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\random_forest_optuna_smoke\manifest.json,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\random_forest_optuna_smoke\optuna_trials.csv,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\random_forest_optuna_smoke\rf_optuna_pipeline.joblib,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\random_forest_optuna_smoke\study.db,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\random_forest_optuna_smoke\validation_metrics.csv,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\random_forest_optuna_smoke\validation_predictions.csv,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\xgboost_smoke\metrics.csv,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\xgboost_smoke\xgb_log_config.json,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\xgboost_smoke\xgb_log_pipeline.joblib,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\xgboost_smoke\xgb_log_predictions.csv,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\xgboost_smoke\xgb_raw_config.json,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\xgboost_smoke\xgb_raw_pipeline.joblib,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\xgboost_smoke\xgb_raw_predictions.csv,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\xgboost_optuna_smoke\best_config.json,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\xgboost_optuna_smoke\best_cv_folds.csv,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\xgboost_optuna_smoke\fold_checkpoint.json,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\xgboost_optuna_smoke\manifest.json,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\xgboost_optuna_smoke\optuna_trials.csv,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\xgboost_optuna_smoke\study.db,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\xgboost_optuna_smoke\validation_metrics.csv,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\xgboost_optuna_smoke\validation_predictions.csv,PASS
+Archive: archive\final_cleanup\outputs\milestone2\regression\diagnostics\xgboost_optuna_smoke\xgb_optuna_pipeline.joblib,PASS
+Archive: archive\final_cleanup\regression_evaluation_update\src\evaluation\regression_evaluation.py,PASS
+Archive: archive\final_cleanup\regression_evaluation_update\src\evaluation\visualize_regression.py,PASS
+Archive: archive\final_cleanup\final_project_inventory.txt,PASS
+Archive: archive\final_cleanup\final_regression_results_audit.txt,PASS
+Archive: archive\final_cleanup\linear_regression_audit.txt,PASS
+Archive: archive\final_cleanup\linear_efficiency_benchmark_output.txt,PASS
+Archive: archive\final_cleanup\linear_regression_grid_search_output.txt,PASS
+Archive: archive\final_cleanup\linear_regression_verification_output.txt,PASS
+Archive: archive\final_cleanup\regression_final_comparison_output.txt,PASS
+Archive: archive\final_cleanup\regression_final_efficiency_output.txt,PASS
+Archive: archive\final_cleanup\regression_revised_test_output.txt,PASS
+Archive: archive\final_cleanup\rf_efficiency_benchmark_output.txt,PASS
+Archive: archive\final_cleanup\robust_aggregation_cv_output.txt,PASS
+Archive: archive\final_cleanup\robust_leaf2_cv_output.txt,PASS
+Archive: archive\final_cleanup\robust_rf_criterion_pilot_output.txt,PASS
+Archive: archive\final_cleanup\robust_rf_training_output.txt,PASS
+Archive: archive\final_cleanup\robust_xgb_cv_output.txt,PASS
+Archive: archive\final_cleanup\robust_xgb_training_output.txt,PASS
+Archive: archive\final_cleanup\xgb_efficiency_benchmark_output.txt,PASS
+Archive: archive\pca\src\dimensionality_reduction\pca_variance_analysis.py,PASS
+Archive: archive\pca\src\dimensionality_reduction\random_forest_pca_experiment.py,PASS
+Archive: archive\pca\src\dimensionality_reduction\regression_pca_cv.py,PASS
+Archive: archive\pca\src\dimensionality_reduction\regression_pca_experiment.py,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\cross_validation\checkpoint.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\cross_validation\combined_validation_results.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\cross_validation\cv_summary.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\cross_validation\figures\cv_mae_folds.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\cross_validation\figures\cv_mae_summary.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\cross_validation\figures\cv_r2_folds.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\cross_validation\figures\cv_r2_summary.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\cross_validation\figures\cv_rmse_folds.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\cross_validation\figures\cv_rmse_summary.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\cross_validation\figures\validation_mae.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\cross_validation\figures\validation_r2.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\cross_validation\figures\validation_rmse.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\cross_validation\fold_results.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\cross_validation\manifest.json,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\cross_validation\pca_cv_comparison.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\linear_regression\comparison.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\linear_regression\figures\mae.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\linear_regression\figures\modelinputfeatures.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\linear_regression\figures\modelsizebytes.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\linear_regression\figures\predictionseconds.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\linear_regression\figures\r2.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\linear_regression\figures\rmse.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\linear_regression\figures\trainingseconds.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\linear_regression\pca_80\config.json,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\linear_regression\pca_80\linear_pca_80_pipeline.joblib,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\linear_regression\pca_80\linear_pca_80_predictions.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\linear_regression\pca_80\metrics.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\linear_regression\pca_90\config.json,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\linear_regression\pca_90\linear_pca_90_pipeline.joblib,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\linear_regression\pca_90\linear_pca_90_predictions.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\linear_regression\pca_90\metrics.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\linear_regression\pca_95\config.json,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\linear_regression\pca_95\linear_pca_95_pipeline.joblib,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\linear_regression\pca_95\linear_pca_95_predictions.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\linear_regression\pca_95\metrics.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\linear_regression\pca_99\config.json,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\linear_regression\pca_99\linear_pca_99_pipeline.joblib,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\linear_regression\pca_99\linear_pca_99_predictions.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\linear_regression\pca_99\metrics.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\random_forest\comparison.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\random_forest\figures\mae.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\random_forest\figures\modelinputfeatures.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\random_forest\figures\modelsizebytes.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\random_forest\figures\predictionseconds.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\random_forest\figures\r2.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\random_forest\figures\rmse.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\random_forest\figures\trainingseconds.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\random_forest\pca_80\config.json,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\random_forest\pca_80\metrics.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\random_forest\pca_80\rf_pca_80_pipeline.joblib,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\random_forest\pca_80\rf_pca_80_predictions.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\random_forest\pca_90\config.json,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\random_forest\pca_90\metrics.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\random_forest\pca_90\rf_pca_90_pipeline.joblib,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\random_forest\pca_90\rf_pca_90_predictions.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\random_forest\pca_95\config.json,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\random_forest\pca_95\metrics.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\random_forest\pca_95\rf_pca_95_pipeline.joblib,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\random_forest\pca_95\rf_pca_95_predictions.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\random_forest\pca_99\config.json,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\random_forest\pca_99\metrics.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\random_forest\pca_99\rf_pca_99_pipeline.joblib,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\random_forest\pca_99\rf_pca_99_predictions.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\variance_analysis\component_thresholds.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\variance_analysis\cumulative_variance.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\variance_analysis\explained_variance.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\pca\variance_analysis\scree_plot.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\final_comparison\pca_cv_comparison.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\final_comparison\pca_validation_comparison.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\final_comparison\figures\pca_comparison.png,PASS
+Archive: archive\pca\outputs\milestone2\regression\final_comparison\technical_audit\audit_checks.csv,PASS
+Archive: archive\pca\outputs\milestone2\regression\final_comparison\technical_audit\audit_summary.json,PASS
+Archive: archive\regenerated_binaries\linear\pipeline.joblib,PASS
+Archive: archive\regenerated_binaries\random_forest\pipeline.joblib,PASS
+Archive: archive\regenerated_binaries\xgboost\pipeline.joblib,PASS
+Regression PCA outputs archived,PASS
+PCA table removed,PASS
+PCA figure removed,PASS
+No active PCA file dependency,PASS
+Standalone Ridge archived,PASS
+Standalone Huber archived,PASS
+psutil dependency recorded,PASS
+Milestone 2 documentation,PASS
+Reproduction commands documented,PASS
+Test limitation documented,PASS
+Inference documentation updated,PASS
+Serialized models excluded,PASS
+Output blanket exclusion removed,PASS
+16 final consolidated figures,PASS
+All figures nonempty,PASS

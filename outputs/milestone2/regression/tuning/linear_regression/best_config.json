@@ -1,0 +1,29 @@
+{
+    "model": "LinearRegression",
+    "params": {
+        "log_target": true,
+        "fit_intercept": true,
+        "tol": 1e-06
+    },
+    "search_space": {
+        "log_target": [
+            false,
+            true
+        ],
+        "fit_intercept": [
+            true,
+            false
+        ],
+        "tol": [
+            1e-06,
+            1e-08,
+            1e-10
+        ]
+    },
+    "cv_folds": 5,
+    "selection_metric": "MAE",
+    "cv_mae": 14.576467662840447,
+    "nonnegative_predictions": true,
+    "training_rows": 56354,
+    "test_evaluated": false
+}

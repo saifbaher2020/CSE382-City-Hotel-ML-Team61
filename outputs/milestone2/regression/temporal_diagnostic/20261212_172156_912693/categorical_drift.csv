@@ -1,0 +1,9 @@
+Feature,TrainCategories,EvaluationCategories,UnseenCategories,UnseenRows,UnseenPercentage,TotalVariationDistance
+ArrivalDateMonth,12,8,0,0,0.0,0.44890070727561826
+Meal,4,3,0,0,0.0,0.11269175708873555
+Country,137,72,0,0,0.0,0.22817997507019555
+MarketSegment,8,7,0,0,0.0,0.2409520601984962
+DistributionChannel,5,4,0,0,0.0,0.05235119253949559
+ReservedRoomType,7,6,0,0,0.0,0.13429670076610276
+CustomerType,4,4,0,0,0.0,0.1990339240750597
+AgentCategory,173,68,16,49,1.981399110392236,0.31124070217685396

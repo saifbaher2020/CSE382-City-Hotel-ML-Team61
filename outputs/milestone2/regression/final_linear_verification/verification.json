@@ -1,0 +1,18 @@
+{
+    "EstimatorParametersMatched": true,
+    "FeatureNamesMatched": true,
+    "CoefficientsMatched": true,
+    "DevelopmentPreprocessingMatched": true,
+    "DevelopmentPredictionsMatched": true,
+    "MaximumDevelopmentPredictionDifference": 0.0,
+    "HistoricalTestRows": 11261,
+    "HistoricalTestMetricsVerified": true,
+    "NewTestInferencePerformed": false,
+    "TrainingPerformed": false,
+    "OriginalArtifactsPreserved": true,
+    "SourceHashes": {
+        "F:\\Universty\\Semester 7\\Machine Learning\\Project\\outputs\\milestone2\\optimized_baselines\\regression\\linear_regression_pipeline.joblib": "44bed73a6d0514b9c0c7396ad0d57e8a36a3e94462ab9cac3283c4c93c7d0bf7",
+        "F:\\Universty\\Semester 7\\Machine Learning\\Project\\outputs\\milestone2\\regression\\tuning\\linear_regression\\linear_optuna_free_pipeline.joblib": "e0c86721c68d43104de500117013c8743d90e96fc8e5756ce4d14aa5b08c5605",
+        "F:\\Universty\\Semester 7\\Machine Learning\\Project\\outputs\\milestone2\\regression\\final_test\\predictions\\m2_linear_test_predictions.csv": "50cccaff7a649554d1935cbfe7f8006a1eb9563ff8264bde6bacb41343f2846d"
+    }
+}

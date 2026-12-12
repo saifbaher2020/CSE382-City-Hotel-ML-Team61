@@ -1,0 +1,3 @@
+ID,Milestone,Model,Algorithm,Stage,LogTarget,TrainingRows,ValidationRows,Features,PreparedFeatures,Hardware,TrainingSeconds,MAE,RMSE,R2
+M1_linear_regression,M1,linear_regression,Linear Regression,baseline,False,56354,11284,16.0,207.0,Local CPU,0.7864193999994313,16.877320610692095,22.961632776398634,0.627624414315961
+M2_linear_regression,M2,linear_regression,Linear Regression,baseline,True,56354,11284,17.0,415.0,Local CPU,0.9901077999984409,14.354343636639266,21.011871069758683,0.6881791724440687

@@ -201,3 +201,31 @@ Planned development includes:
 ## Project Status
 
 Milestone 1 implementation and post-baseline optimization are being integrated into the shared repository. Milestone 2 development is in progress.
+
+
+## Milestone 2 - Regression Implementation
+
+The individual regression implementation includes:
+
+- Linear Regression with Grid Search.
+- Random Forest with Optuna and median aggregation.
+- XGBoost with Optuna and Pseudo-Huber loss.
+- Cross-validation and robustness investigations.
+- Leakage and temporal generalization analysis.
+- Computational efficiency comparisons.
+- Model regeneration and inference verification.
+
+| Algorithm | Validation MAE | CV MAE |
+|---|---:|---:|
+| Linear Regression | 14.3542 | 14.5765 |
+| Random Forest | 6.5462 | 7.6046 |
+| XGBoost | 7.3440 | 8.2101 |
+
+Regression inference verification: 49/49 checks passed.
+
+Full instructions: [Regression workflow](src/regression/README.md)
+
+Experimental evidence: outputs/milestone2/regression/
+
+The revised test assessment is not an independent confirmation
+because robustness improvements followed the original test assessment.

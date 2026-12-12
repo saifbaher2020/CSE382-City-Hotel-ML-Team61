@@ -1,0 +1,51 @@
+{
+  "data_hash": "36a08ca861ccae7696f05c08cb3902339b212ee51c313f09617dcb39d864c8e9",
+  "sources": {
+    "random_forest_optuna.py": "f2cd17d020965a9a29a042a42f1794f67900ed962e2c02921cb30482346f5cbb",
+    "optimized_pipeline.py": "b30f29b4b12fc97e40dbc88a1e48f0a3722e88bb2f1aeeaf5abe1e5115fce1c9",
+    "modeling_pipeline.py": "213c7d325beb9bd50f3ef77ea644d804cd1696fd142e7f4e0d034ca29b9fac88",
+    "preprocessor.py": "3d06e5cfd1f03d034af89cf61dc48b4fc6ceda6ed2a9ff90349c24e2321298d8"
+  },
+  "sklearn": "1.9.1",
+  "optuna": "5.1.0",
+  "numpy": "2.5.4",
+  "pandas": "3.1.0",
+  "jobs": 8,
+  "folds": 5,
+  "seed": 42,
+  "space": {
+    "n_estimators": [
+      100,
+      200,
+      300
+    ],
+    "max_depth": [
+      15,
+      25,
+      40,
+      null
+    ],
+    "min_samples_split": [
+      2,
+      5,
+      10
+    ],
+    "min_samples_leaf": [
+      1,
+      2,
+      4
+    ],
+    "max_features": [
+      0.3,
+      0.6,
+      1.0
+    ],
+    "log_target": [
+      false,
+      true
+    ]
+  },
+  "smoke": false,
+  "startup_trials": 5,
+  "metric": "mean fold MAE in original ADR units"
+}

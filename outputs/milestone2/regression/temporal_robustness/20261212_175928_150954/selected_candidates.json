@@ -1,0 +1,4 @@
+{
+  "random_forest": "random_forest",
+  "xgboost": "xgboost"
+}

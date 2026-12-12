@@ -1,0 +1,28 @@
+{
+    "experiment": {
+        "id": "log_target",
+        "name": "Log Target",
+        "treatment": "log"
+    },
+    "hyperparameters": {
+        "n_estimators": 300,
+        "max_depth": null,
+        "min_samples_split": 2,
+        "min_samples_leaf": 1,
+        "max_features": 0.6,
+        "random_state": 42,
+        "n_jobs": 8
+    },
+    "training_target_information": {
+        "TrainingRows": 56354,
+        "RemovedRows": 0,
+        "ModifiedTargetRows": 0,
+        "CapThreshold": null,
+        "MaximumTrainingADR": 5400.0,
+        "LogTarget": true
+    },
+    "validation_targets_modified": false,
+    "pca_enabled": false,
+    "test_evaluated_in_this_experiment": false,
+    "model_sha256": "6b2b3134e2ed74ad3d8902656dccbdf9c1b5468261110ea138df904a96242f43"
+}

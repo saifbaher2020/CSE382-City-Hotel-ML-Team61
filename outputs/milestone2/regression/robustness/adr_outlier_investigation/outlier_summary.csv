@@ -1,0 +1,2 @@
+TrainingRows,OutlierIndex,OutlierADR,MedianADR,SecondHighestADR,HighestToSecondHighestRatio,Q1,Q3,IQR,UpperFence,ExtremeUpperFence,MAD,ModifiedZScore,SimilarBookings,SimilarMedianADR,SimilarMaximumADR,Closest30MedianADR,Closest30MaximumADR
+56354,8455,5400.0,99.9,510.0,10.588235294117647,79.5325,126.0,46.4675,195.70125000000002,265.40250000000003,22.67,157.69375606528453,0,,,100.0,178.0

@@ -1,0 +1,47 @@
+{
+  "evaluation_type": "Post-test robustness assessment",
+  "independent_test": false,
+  "primary_model": "Median_RF",
+  "alternative_model": "XGB_Huber_20",
+  "reference_model": "Ridge",
+  "selection_metric": "Grouped CV MAE",
+  "training_rows": 56354,
+  "validation_rows": 11284,
+  "expected_test_rows": 11261,
+  "selection_evidence": {
+    "Median_RF": {
+      "ValidationMAE": 6.5462,
+      "CV_MAE": 7.6046,
+      "aggregation": "median"
+    },
+    "XGB_Huber_20": {
+      "ValidationMAE": 7.344,
+      "CV_MAE": 8.2101,
+      "objective": "reg:pseudohubererror",
+      "huber_slope": 20,
+      "nonnegative_prediction": true
+    },
+    "Ridge": {
+      "ValidationMAE": 14.3324,
+      "CV_MAE": 14.5663
+    }
+  },
+  "model_hashes": {
+    "Median_RF": "553c7dbf5358c4a5bf2f748f403e5a9cc4e2547ee85f1f0a4bd0e0af85d836c6",
+    "XGB_Huber_20": "9d46fd33d657ac40a1bd7d0a3338e78522f2963c7eb90441ef089766278035ce",
+    "Ridge": "7f20912f02f78985a56663b688b8f7b7523d3d0fe93874aa619c52ec6a0a58be"
+  },
+  "model_paths": {
+    "Median_RF": "outputs\\milestone2\\regression\\tuning\\random_forest\\rf_optuna_pipeline.joblib",
+    "XGB_Huber_20": "outputs\\milestone2\\regression\\robustness\\robust_xgb_training\\XGB_Huber_20\\pipeline.joblib",
+    "Ridge": "outputs\\milestone2\\regression\\tuning\\ridge\\ridge_optuna_pipeline.joblib"
+  },
+  "data_hash": "6796f5b9b2b9e7281662b29730fc2880f8e614107d0d14d09be2ede1a6e605a4",
+  "split_hash": "5ac04ffb7b59d4c90d8b0e0088780e21780e032a33d36712107d851bf532efc2",
+  "evaluation_code_hash": "01435912993d67944085c16f1102b931d956bd39ae7cd5b152250b6bc888eb7d",
+  "original_test_hashes": {
+    "Original_RF": "094f5c789cb9ee1050514d1f2544e9ca5fa9200235091c49fb3292bd779c2ee6",
+    "Original_XGB": "4265f5d2d1d01d26f519af397287576396b246426f01e1b29ab1aa8f0038dc85",
+    "Ridge": "ad856ff67b581be77a02644ba2ab5a8d70e8937db7e55a5e82648ca8a04281a5"
+  }
+}

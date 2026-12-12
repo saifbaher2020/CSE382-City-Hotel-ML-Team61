@@ -1,0 +1,22 @@
+{
+  "params": {
+    "n_estimators": 300,
+    "max_depth": null,
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": 0.6,
+    "log_target": false
+  },
+  "cv_mae": 8.677036157937078,
+  "cv_metrics": {
+    "MAE_mean": 8.677036157937078,
+    "MAE_std": 0.3532174230581049,
+    "R2_mean": 0.6379467968473084,
+    "R2_std": 0.27084059292759466,
+    "RMSE_mean": 26.15874083745651,
+    "RMSE_std": 16.01568248492406,
+    "TrainingSeconds_mean": 188.9056018400006,
+    "TrainingSeconds_std": 2.1592309922384856
+  },
+  "trial": 17
+}

@@ -1,0 +1,34 @@
+{
+    "OfficialAlgorithms": [
+        "Linear Regression",
+        "Random Forest",
+        "XGBoost"
+    ],
+    "PrimaryModel": "Median Random Forest",
+    "SelectionMetric": "Grouped CV MAE",
+    "PrimaryCVMAE": 7.604579857165876,
+    "EfficiencyAlternative": "XGBoost Pseudo-Huber 20",
+    "LinearReference": "Log Linear Regression",
+    "TrainingRows": 56354,
+    "ValidationRows": 11284,
+    "EligibleTestRows": 11261,
+    "ADR5400Retained": true,
+    "TargetCapping": false,
+    "AdditionalTrainingPerformed": false,
+    "NewTestInferencePerformed": false,
+    "EfficiencyBenchmarkComplete": true,
+    "ImportantNotes": [
+        "Original independent test evidence preserved.",
+        "Revised RF and XGBoost assessments are not independent.",
+        "Linear nonnegative test results reuse historical predictions.",
+        "CV metrics are development estimates after model selection.",
+        "Dimensionality reduction is outside this regression workflow.",
+        "All three efficiency benchmarks completed in separate runs.",
+        "Linear grid winner matches the existing M2 baseline.",
+        "Same-feature Linear CV comparison is reported separately.",
+        "M1 to M2 improvement combines feature and target changes.",
+        "Revised test assessments are not fresh independent evaluations.",
+        "Loading RAM increase is not peak inference memory.",
+        "All three efficiency benchmarks completed. Measurements were collected in separate runs."
+    ]
+}

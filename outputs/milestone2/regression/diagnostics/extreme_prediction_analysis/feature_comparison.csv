@@ -1,0 +1,18 @@
+Feature,TrainingOutlierValue,ProblemBookingValue,Identical
+LeadTime,35,105,False
+ArrivalDateYear,2016,2016,True
+ArrivalDateMonth,March,April,False
+ArrivalDateWeekNumber,13,15,False
+ArrivalDateDayOfMonth,25,6,False
+StaysInWeekendNights,0,0,True
+StaysInWeekNights,1,1,True
+Adults,2,2,True
+Children,0.0,0.0,True
+Babies,0,0,True
+Meal,BB       ,BB       ,True
+Country,PRT,PRT,True
+MarketSegment,Offline TA/TO,Offline TA/TO,True
+DistributionChannel,TA/TO,TA/TO,True
+ReservedRoomType,A               ,A               ,True
+CustomerType,Transient,Transient,True
+AgentCategory,12,12,True

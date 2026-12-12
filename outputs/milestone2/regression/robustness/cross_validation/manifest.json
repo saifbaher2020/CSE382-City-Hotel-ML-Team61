@@ -1,0 +1,103 @@
+{
+    "scope": "post-test development CV",
+    "original_test_reused": false,
+    "training_rows": 56354,
+    "features": [
+        "LeadTime",
+        "ArrivalDateYear",
+        "ArrivalDateMonth",
+        "ArrivalDateWeekNumber",
+        "ArrivalDateDayOfMonth",
+        "StaysInWeekendNights",
+        "StaysInWeekNights",
+        "Adults",
+        "Children",
+        "Babies",
+        "Meal",
+        "Country",
+        "MarketSegment",
+        "DistributionChannel",
+        "ReservedRoomType",
+        "CustomerType",
+        "AgentCategory"
+    ],
+    "random_seed": 42,
+    "folds": [
+        {
+            "fold": 1,
+            "training_rows": 45021,
+            "validation_rows": 11333,
+            "training_indices_sha256": "6ab36347a6d5a72a580af895737516060dccd74a6782778bfbfac280961f6edb",
+            "validation_indices_sha256": "2d2a1dade609445d148ec619f9e25897d1b6ee0a4b1666ae5ba545b455386bc6"
+        },
+        {
+            "fold": 2,
+            "training_rows": 45045,
+            "validation_rows": 11309,
+            "training_indices_sha256": "48e52573438b44eef8f66f1097b970a8faf744935b323c315f1eb53e9d57104e",
+            "validation_indices_sha256": "605db35501086056ddc2b6c8d9a4456b2783eaf37d81838d17ece9f1f6946e37"
+        },
+        {
+            "fold": 3,
+            "training_rows": 45561,
+            "validation_rows": 10793,
+            "training_indices_sha256": "8ab34d856fc008c21d53754e875c4cbf35882ff878872d6374848e589e779c06",
+            "validation_indices_sha256": "4afeebbde69b27691e530566db624b0a259ad00bcce1984a44ea55dc815e84c0"
+        },
+        {
+            "fold": 4,
+            "training_rows": 44836,
+            "validation_rows": 11518,
+            "training_indices_sha256": "f8ddcd72602da088f1870d15186f9fa8b40f538bc2c2f8dc903f4a5bf1de91a3",
+            "validation_indices_sha256": "ca722049e785d379da0e340978a4d912a43f7880cc4fd9e3bb010131dee644e5"
+        },
+        {
+            "fold": 5,
+            "training_rows": 44953,
+            "validation_rows": 11401,
+            "training_indices_sha256": "7e14e23c43c75ed8da6307a4dae6223b05191fa96d0e02f77ddf03b1b310b581",
+            "validation_indices_sha256": "2be1b105749602a4755579cb656e85fee85bbb369c7f7594a932520ee5318b8c"
+        }
+    ],
+    "candidates": [
+        {
+            "id": "log_target",
+            "name": "Log Target",
+            "treatment": "log"
+        },
+        {
+            "id": "cap_999",
+            "name": "Cap 99.9%",
+            "treatment": "cap",
+            "quantile": 0.999
+        },
+        {
+            "id": "exclude_5400",
+            "name": "Exclude ADR 5400",
+            "treatment": "exclude"
+        }
+    ],
+    "hyperparameters": {
+        "n_estimators": 300,
+        "max_depth": null,
+        "min_samples_split": 2,
+        "min_samples_leaf": 1,
+        "max_features": 0.6,
+        "random_state": 42,
+        "n_jobs": 8
+    },
+    "sklearn_version": "1.9.1",
+    "numpy_version": "2.5.4",
+    "pandas_version": "3.1.0",
+    "files": {
+        "data\\H2.csv": "6796f5b9b2b9e7281662b29730fc2880f8e614107d0d14d09be2ede1a6e605a4",
+        "outputs\\splits\\split_assignments.csv": "5ac04ffb7b59d4c90d8b0e0088780e21780e032a33d36712107d851bf532efc2",
+        "outputs\\audit\\modeling_eligibility.csv": "a9649dcb5242c9253e0f9637d255c3da5ed0a788c5a499ad1bcc96105cb751d0",
+        "src\\preprocessing\\modeling_pipeline.py": "213c7d325beb9bd50f3ef77ea644d804cd1696fd142e7f4e0d034ca29b9fac88",
+        "src\\preprocessing\\optimized_pipeline.py": "1f64f089d5a6f3d8d078a95a51aec26bffbd67f9417c11ccb21f12d0921906d7",
+        "src\\preprocessing\\preprocessor.py": "3d06e5cfd1f03d034af89cf61dc48b4fc6ceda6ed2a9ff90349c24e2321298d8",
+        "src\\experiments\\regression_robustness\\robustness_cross_validation.py": "6ee1cd9f63168fee1f7ff57e4b18e4198e68578fcc737fe2c28d80e80922d463",
+        "src\\experiments\\regression_robustness\\target_treatment_experiment.py": "722365756a2b629c50aec24b908fa01f9ea0380323a0deee398cdb0788f6beb7",
+        "outputs\\milestone2\\regression\\robustness\\target_treatment\\comparison.csv": "c629694c6ab039e50bf98fb285d2c62a90dd2edf6d771ceccde93a8985f6e52c"
+    }
+}

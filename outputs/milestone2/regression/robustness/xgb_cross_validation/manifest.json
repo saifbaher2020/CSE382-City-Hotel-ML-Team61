@@ -1,0 +1,40 @@
+{
+  "data_hash": "a5b536bddb3bc8956d4d1abac40c82ec8042e4d0c5e42c229fbcfa6a000490f6",
+  "source_hashes": {
+    "robust_xgb_cv.py": "9b3f38cb1a9403a07ba631bf1a72dcd99d24e01ae28ce937d3a57604ac0b58d7",
+    "optimized_pipeline.py": "1f64f089d5a6f3d8d078a95a51aec26bffbd67f9417c11ccb21f12d0921906d7",
+    "modeling_pipeline.py": "213c7d325beb9bd50f3ef77ea644d804cd1696fd142e7f4e0d034ca29b9fac88",
+    "preprocessor.py": "3d06e5cfd1f03d034af89cf61dc48b4fc6ceda6ed2a9ff90349c24e2321298d8"
+  },
+  "parameters": {
+    "n_estimators": 1000,
+    "max_depth": 12,
+    "learning_rate": 0.04408468665669281,
+    "subsample": 0.844272245515262,
+    "colsample_bytree": 0.9342857174394806,
+    "min_child_weight": 7,
+    "gamma": 4.753270698287463,
+    "reg_alpha": 9.836636547835806,
+    "reg_lambda": 0.052583022174693,
+    "objective": "reg:pseudohubererror",
+    "tree_method": "hist",
+    "device": "cuda",
+    "random_state": 42,
+    "n_jobs": 8,
+    "verbosity": 1
+  },
+  "huber_slopes": [
+    10,
+    20,
+    50
+  ],
+  "methods": [
+    "Original",
+    "NonNegative"
+  ],
+  "folds": 5,
+  "xgboost_version": "3.2.0",
+  "sklearn_version": "1.9.1",
+  "numpy_version": "2.5.4",
+  "pandas_version": "3.1.0"
+}

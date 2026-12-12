@@ -1,0 +1,25 @@
+Algorithm,Trial,Parameter,Value,Type
+Random Forest,17,n_estimators,300,Tuned
+Random Forest,17,max_depth,null,Tuned
+Random Forest,17,min_samples_split,2,Tuned
+Random Forest,17,min_samples_leaf,1,Tuned
+Random Forest,17,max_features,0.6,Tuned
+Random Forest,17,log_target,false,Tuned
+XGBoost,91,n_estimators,1000,Tuned
+XGBoost,91,max_depth,12,Tuned
+XGBoost,91,learning_rate,0.04408468665669281,Tuned
+XGBoost,91,subsample,0.844272245515262,Tuned
+XGBoost,91,colsample_bytree,0.9342857174394806,Tuned
+XGBoost,91,min_child_weight,7,Tuned
+XGBoost,91,gamma,4.753270698287463,Tuned
+XGBoost,91,reg_alpha,9.836636547835806,Tuned
+XGBoost,91,reg_lambda,0.052583022174693,Tuned
+XGBoost,91,log_target,false,Tuned
+XGBoost,91,objective,"""reg:squarederror""",Fixed
+XGBoost,91,tree_method,"""hist""",Fixed
+XGBoost,91,device,"""cuda""",Fixed
+XGBoost,91,random_state,42,Fixed
+XGBoost,91,n_jobs,8,Fixed
+XGBoost,91,verbosity,1,Fixed
+Ridge,31,alpha,1.2927610531514182,Tuned
+Ridge,31,log_target,true,Tuned

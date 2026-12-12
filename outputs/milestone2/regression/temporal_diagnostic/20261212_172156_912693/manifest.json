@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETE",
+  "training_fits": 6,
+  "chronological_training_rows": 36478,
+  "matched_training_rows": 36478,
+  "evaluation_rows": 2473,
+  "chronological_overlap": 0,
+  "matched_overlap": 0,
+  "cutoff": "2017-01-01",
+  "random_seed": 42,
+  "device_requested": "cuda",
+  "protected_files_verified": 8,
+  "original_artifacts_changed": false,
+  "test_inference": false,
+  "hyperparameter_search": false,
+  "matched_control_is_forecast": false,
+  "figure_count": 10
+}

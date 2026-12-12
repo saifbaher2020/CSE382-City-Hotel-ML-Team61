@@ -1,0 +1,3 @@
+Family,SelectedCandidate,OriginalTemporalMAE,CandidateTemporalMAE,TemporalImprovementPercentage,OrdinaryValidationMAE,OrdinaryMAEChangePercentage,Decision
+random_forest,random_forest,20.553870804690657,20.553870804690657,0.0,,,KEEP_ORIGINAL
+xgboost,xgboost,20.98643701697572,20.98643701697572,0.0,,,KEEP_ORIGINAL

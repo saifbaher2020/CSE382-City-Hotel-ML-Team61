@@ -1,0 +1,23 @@
+{
+    "Model": "random_forest",
+    "Parameters": {
+        "n_estimators": 300,
+        "max_depth": null,
+        "min_samples_split": 2,
+        "min_samples_leaf": 1,
+        "max_features": 0.6,
+        "random_state": 42,
+        "n_jobs": 8
+    },
+    "LogTarget": false,
+    "PredictionMethod": "Median tree aggregation",
+    "SourceConfig": "outputs\\milestone2\\regression\\tuning\\random_forest\\best_config.json",
+    "SourceConfigSHA256": "8bc5b219b1a87a4efc42db11f9bc497b1cc04cf029ec5880957d859c73d76ef5",
+    "ModelSHA256": "553c7dbf5358c4a5bf2f748f403e5a9cc4e2547ee85f1f0a4bd0e0af85d836c6",
+    "HyperparameterSearchPerformed": false,
+    "TestEvaluated": false,
+    "TrainingTargetCapped": false,
+    "ADR5400Removed": false,
+    "ActualDevice": "cpu",
+    "Verification": "PASS"
+}

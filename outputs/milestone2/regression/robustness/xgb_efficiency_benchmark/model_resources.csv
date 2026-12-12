@@ -1,0 +1,2 @@
+Model,ModelFileSizeMiB,LoadingSeconds,RAMBeforeLoadingMiB,RAMAfterLoadingMiB,EstimatedLoadingRAMIncreaseMiB
+XGB_Huber_20,5.991306304931641,0.240022100000715,178.16015625,313.78515625,135.625

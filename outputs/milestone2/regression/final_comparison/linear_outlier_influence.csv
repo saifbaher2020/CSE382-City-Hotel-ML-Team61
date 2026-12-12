@@ -1,0 +1,2 @@
+MAE_With_Outlier,MAE_Without_Outlier,MeanPredictionChange,P95PredictionChange,MaximumPredictionChange,RefitMaximumDifference
+14.354192041836543,14.363703090223627,0.03875370437185886,0.1015585666642317,1.4411361830787115,0.0

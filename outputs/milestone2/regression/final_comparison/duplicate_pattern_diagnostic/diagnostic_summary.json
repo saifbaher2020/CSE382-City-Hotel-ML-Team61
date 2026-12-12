@@ -1,0 +1,14 @@
+{
+    "TrainingRows": 56354,
+    "UniqueTrainingPatterns": 36014,
+    "ValidationRows": 11284,
+    "SeenValidationRows": 1587,
+    "UnseenValidationRows": 9697,
+    "SeenValidationPercentage": 14.064161644806806,
+    "InputFeatures": 17,
+    "TrainingPerformed": false,
+    "ValidationInferencePerformed": true,
+    "TestInferencePerformed": false,
+    "ModelSelectionChanged": false,
+    "SplitChanged": false
+}

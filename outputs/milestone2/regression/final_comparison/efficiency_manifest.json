@@ -1,0 +1,38 @@
+{
+    "Algorithms": [
+        "Linear Regression",
+        "Random Forest",
+        "XGBoost"
+    ],
+    "Device": "CPU",
+    "BatchSizes": [
+        1,
+        100,
+        1000,
+        11284
+    ],
+    "TrainingPerformed": false,
+    "NewInferencePerformed": false,
+    "HistoricalBenchmarkResultsReused": true,
+    "SourceArtifactsUnchanged": true,
+    "BenchmarkConditionsIdentical": false,
+    "Notes": [
+        "Benchmarks collected in separate runs.",
+        "Linear Regression used 20 repetitions.",
+        "RF and XGBoost used 10 repetitions.",
+        "RAM increase is not peak inference memory.",
+        "RF uses sequential median for small batches.",
+        "RF uses parallel median for large batches.",
+        "Test metrics are revised historical assessments."
+    ],
+    "SourceHashes": {
+        "outputs\\milestone2\\regression\\robustness\\linear_efficiency_benchmark\\model_resources.csv": "832cbc621e1c21e37178bc1df3737f06edc0f6621b7de47dd275f5f8e9d64873",
+        "outputs\\milestone2\\regression\\robustness\\rf_efficiency_benchmark\\model_resources.csv": "7da1cc5960368f381b7a85c204b50112c012e4acf5fff3ed342d940185aebc62",
+        "outputs\\milestone2\\regression\\robustness\\xgb_efficiency_benchmark\\model_resources.csv": "261b435a78738b3c89f5f2c418835f5b77925070369c0bde93811b8d0c2f266f",
+        "outputs\\milestone2\\regression\\robustness\\linear_efficiency_benchmark\\inference_benchmark.csv": "9cebecb811291266294083d786ef5cc796b5a7623f5ac5e141cd73f0062f6b7d",
+        "outputs\\milestone2\\regression\\robustness\\rf_efficiency_benchmark\\inference_benchmark.csv": "5d609b59ead13097c32681c1f9724cd05a420908b3637739452f07b20a1318da",
+        "outputs\\milestone2\\regression\\robustness\\xgb_efficiency_benchmark\\inference_benchmark.csv": "755c44f2ad87df155afbfe051294c9142d88039065a36463ca1d803199e0e89f",
+        "outputs\\milestone2\\regression\\robustness\\linear_efficiency_benchmark\\accuracy_verification.csv": "0b762b8e7c2eb29647d5d113082f14ef67593586854f9bd8611bc5a249776435",
+        "outputs\\milestone2\\regression\\final_comparison\\final_model_test_summary.csv": "2d88164ff3423ea3924f5ed6d5db3351d1ec20cd01728f1c4a5db55e32adecac"
+    }
+}

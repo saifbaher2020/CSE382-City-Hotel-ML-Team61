@@ -1,0 +1,31 @@
+OriginalRowIndex,LeadTime,ArrivalDateYear,ArrivalDateMonth,ArrivalDateWeekNumber,ArrivalDateDayOfMonth,StaysInWeekendNights,StaysInWeekNights,Adults,Children,Babies,Meal,Country,MarketSegment,DistributionChannel,ReservedRoomType,CustomerType,AgentCategory,ADR
+8455,35,2016,March,13,25,0,1,2,0.0,0,BB       ,PRT,Offline TA/TO,TA/TO,A               ,Transient,12,5400.0
+71343,0,2017,May,19,9,0,1,1,0.0,0,BB       ,ITA,Offline TA/TO,TA/TO,A               ,Transient,159,510.0
+63852,81,2016,December,53,31,1,1,2,2.0,0,BB       ,PRT,Direct,Direct,E               ,Transient-Party,NoAgent,451.5
+63729,21,2016,December,53,30,0,2,3,0.0,0,BB       ,FRA,Online TA,TA/TO,D               ,Transient,9,375.5
+78455,14,2017,August,33,18,1,2,3,2.0,0,HB       ,ESP,Direct,Direct,G               ,Transient,14,372.33
+53786,173,2016,July,31,25,1,2,2,1.0,0,HB       ,FRA,Offline TA/TO,TA/TO,A               ,Transient-Party,28,365.0
+32906,31,2017,August,32,11,0,1,2,3.0,0,BB       ,PRT,Online TA,TA/TO,G               ,Transient,8,352.5
+63713,43,2016,December,53,29,0,3,2,2.0,0,HB       ,BEL,Online TA,TA/TO,F               ,Transient,9,349.63
+70081,3,2017,April,16,22,0,1,2,2.0,0,HB       ,ESP,Online TA,TA/TO,F               ,Transient,9,336.0
+72640,35,2017,May,21,25,0,3,3,2.0,0,BB       ,CHE,Direct,Direct,G               ,Transient,14,335.0
+74475,2,2017,June,25,20,0,3,2,0.0,0,BB       ,NLD,Direct,Direct,G               ,Transient,14,333.67
+50220,28,2016,June,23,2,0,3,2,2.0,0,BB       ,PRT,Online TA,TA/TO,F               ,Transient,9,332.57
+27923,23,2017,May,19,10,2,4,2,2.0,0,HB       ,FRA,Online TA,TA/TO,F               ,Transient,9,328.67
+78181,190,2017,August,32,12,2,3,2,3.0,0,BB       ,PRT,Online TA,TA/TO,G               ,Transient,8,326.5
+70520,14,2017,April,17,25,0,4,2,2.0,0,HB       ,FRA,Direct,Direct,G               ,Transient,14,324.5
+28037,38,2017,May,19,12,2,7,3,1.0,0,BB       ,PRT,Online TA,TA/TO,G               ,Transient,7,321.94
+76090,51,2017,July,28,11,0,4,2,3.0,0,BB       ,MEX,Online TA,TA/TO,G               ,Transient,8,321.5
+30600,74,2017,June,25,20,0,2,3,2.0,0,BB       ,ITA,Online TA,TA/TO,F               ,Transient-Party,9,318.5
+55007,6,2016,August,33,13,0,1,2,2.0,0,HB       ,IRL,Online TA,TA/TO,F               ,Transient,9,316.0
+71096,7,2017,May,18,3,0,4,2,2.0,0,HB       ,ESP,Direct,Direct,G               ,Transient,14,316.0
+28525,11,2017,May,20,19,0,2,3,2.0,0,BB       ,PRT,Corporate,Corporate,G               ,Group,NoAgent,315.0
+30285,30,2017,June,24,15,0,3,2,2.0,0,HB       ,PRT,Direct,Direct,G               ,Transient,14,315.0
+63863,57,2016,December,53,30,1,2,2,0.0,0,HB       ,FRA,Online TA,TA/TO,D               ,Transient,9,314.1
+69390,36,2017,April,15,10,1,1,2,3.0,0,BB       ,GBR,Online TA,TA/TO,G               ,Transient,8,312.5
+54504,206,2016,August,32,5,0,1,2,2.0,0,HB       ,GBR,Direct,Direct,G               ,Transient,14,309.5
+74521,13,2017,June,25,22,0,2,2,0.0,0,BB       ,ITA,Online TA,TA/TO,F               ,Transient,7,307.8
+31405,21,2017,July,27,6,0,1,2,2.0,0,HB       ,THA,Online TA,TA/TO,F               ,Transient,9,307.0
+77065,47,2017,July,30,28,0,2,2,1.0,0,HB       ,SWE,Online TA,TA/TO,F               ,Transient,9,307.0
+16947,11,2016,September,38,16,1,2,2,2.0,0,HB       ,FRA,Online TA,TA/TO,F               ,Transient,9,306.0
+52678,4,2016,July,28,8,1,2,2,2.0,0,BB       ,MEX,Online TA,TA/TO,G               ,Transient,8,306.0

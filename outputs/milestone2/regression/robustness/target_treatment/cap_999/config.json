@@ -1,0 +1,29 @@
+{
+    "experiment": {
+        "id": "cap_999",
+        "name": "Cap 99.9%",
+        "treatment": "cap",
+        "quantile": 0.999
+    },
+    "hyperparameters": {
+        "n_estimators": 300,
+        "max_depth": null,
+        "min_samples_split": 2,
+        "min_samples_leaf": 1,
+        "max_features": 0.6,
+        "random_state": 42,
+        "n_jobs": 8
+    },
+    "training_target_information": {
+        "TrainingRows": 56354,
+        "RemovedRows": 0,
+        "ModifiedTargetRows": 56,
+        "CapThreshold": 290.0,
+        "MaximumTrainingADR": 290.0,
+        "LogTarget": false
+    },
+    "validation_targets_modified": false,
+    "pca_enabled": false,
+    "test_evaluated_in_this_experiment": false,
+    "model_sha256": "b9b87d0cc55bdc06ceec70f670460f538bb485b1ed45626d99114e076b0bc48a"
+}

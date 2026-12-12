@@ -1,0 +1,33 @@
+{
+    "Model": "xgboost",
+    "Parameters": {
+        "n_estimators": 1000,
+        "max_depth": 12,
+        "learning_rate": 0.04408468665669281,
+        "subsample": 0.844272245515262,
+        "colsample_bytree": 0.9342857174394806,
+        "min_child_weight": 7,
+        "gamma": 4.753270698287463,
+        "reg_alpha": 9.836636547835806,
+        "reg_lambda": 0.052583022174693,
+        "tree_method": "hist",
+        "device": "cuda",
+        "random_state": 42,
+        "n_jobs": 8,
+        "verbosity": 1,
+        "base_score": 99.9,
+        "objective": "reg:pseudohubererror",
+        "huber_slope": 20
+    },
+    "LogTarget": false,
+    "PredictionMethod": "Nonnegative clipping",
+    "SourceConfig": "outputs\\milestone2\\regression\\robustness\\robust_xgb_training\\XGB_Huber_20\\config.json",
+    "SourceConfigSHA256": "4e974077aec9aeaebdce6330f5d6705e4d18042b80d5600a0efcd8fd86b41202",
+    "ModelSHA256": "502d664853dfaf0438d91e9ea00b1ffd0af9392e3193d392982610320ce5c847",
+    "HyperparameterSearchPerformed": false,
+    "TestEvaluated": false,
+    "TrainingTargetCapped": false,
+    "ADR5400Removed": false,
+    "ActualDevice": "cuda:0",
+    "Verification": "PASS"
+}

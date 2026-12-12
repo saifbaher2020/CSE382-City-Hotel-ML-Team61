@@ -1,0 +1,8 @@
+{
+    "completed": true,
+    "models_evaluated": 13,
+    "selected_model": "rf_optuna",
+    "eligible_test_rows": 11261,
+    "models_retrained": false,
+    "test_used_for_selection": false
+}

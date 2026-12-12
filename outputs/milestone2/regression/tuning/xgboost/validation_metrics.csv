@@ -1,0 +1,2 @@
+Model,LogTarget,Device,TrainingRows,Features,PreparedFeatures,Rows,TrainingSeconds,MAE,RMSE,R2
+xgb_optuna,False,cuda:0,56354,17,415,11284,18.02654480000001,8.562908478405237,18.884228681504027,0.748131319405057

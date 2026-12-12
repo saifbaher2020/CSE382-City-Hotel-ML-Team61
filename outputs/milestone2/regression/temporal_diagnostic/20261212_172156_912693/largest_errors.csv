@@ -1,0 +1,181 @@
+OriginalRowIndex,Model,Strategy,ActualADR,PredictedADR,SignedError,AbsoluteError,AgentCategory,MarketSegment,DistributionChannel,CustomerType,ReservedRoomType,Meal,Country,ArrivalDateMonth,Adults,BookingMonth,ADRRange,UnseenCategoryStatus
+33275,linear,Matched_Size_Control,318.0,126.83253865861114,-191.16746134138884,191.16746134138884,NoAgent,Direct,Direct,Group,D               ,BB       ,PRT,August,2,2017-08,"(300.0, inf]",All_categories_seen
+27233,linear,Chronological,6.0,194.11708119517206,188.11708119517206,188.11708119517206,195,Offline TA/TO,GDS,Transient,E               ,BB       ,USA,May,1,2017-04,"(-inf, 50.0]",All_categories_seen
+33275,linear,Chronological,318.0,132.10256336931974,-185.89743663068026,185.89743663068026,NoAgent,Direct,Direct,Group,D               ,BB       ,PRT,August,2,2017-08,"(300.0, inf]",All_categories_seen
+27233,random_forest,Matched_Size_Control,6.0,190.0,184.0,184.0,195,Offline TA/TO,GDS,Transient,E               ,BB       ,USA,May,1,2017-04,"(-inf, 50.0]",All_categories_seen
+67515,xgboost,Chronological,251.0,70.43895721435547,-180.56104278564453,180.56104278564453,254,Groups,TA/TO,Transient-Party,A               ,BB       ,ESP,March,1,2017-02,"(200.0, 300.0]",At_least_one_unseen
+67488,xgboost,Chronological,251.0,70.43895721435547,-180.56104278564453,180.56104278564453,254,Groups,TA/TO,Transient-Party,A               ,BB       ,ESP,March,1,2017-02,"(200.0, 300.0]",At_least_one_unseen
+27233,xgboost,Matched_Size_Control,6.0,183.99005126953125,177.99005126953125,177.99005126953125,195,Offline TA/TO,GDS,Transient,E               ,BB       ,USA,May,1,2017-04,"(-inf, 50.0]",All_categories_seen
+27233,linear,Matched_Size_Control,6.0,183.31110331575616,177.31110331575616,177.31110331575616,195,Offline TA/TO,GDS,Transient,E               ,BB       ,USA,May,1,2017-04,"(-inf, 50.0]",All_categories_seen
+67515,random_forest,Chronological,251.0,75.0,-176.0,176.0,254,Groups,TA/TO,Transient-Party,A               ,BB       ,ESP,March,1,2017-02,"(200.0, 300.0]",At_least_one_unseen
+67488,random_forest,Chronological,251.0,75.0,-176.0,176.0,254,Groups,TA/TO,Transient-Party,A               ,BB       ,ESP,March,1,2017-02,"(200.0, 300.0]",At_least_one_unseen
+27233,random_forest,Chronological,6.0,174.33,168.33,168.33,195,Offline TA/TO,GDS,Transient,E               ,BB       ,USA,May,1,2017-04,"(-inf, 50.0]",All_categories_seen
+67515,linear,Chronological,251.0,84.44505469550812,-166.55494530449187,166.55494530449187,254,Groups,TA/TO,Transient-Party,A               ,BB       ,ESP,March,1,2017-02,"(200.0, 300.0]",At_least_one_unseen
+67488,linear,Chronological,251.0,84.44505469550812,-166.55494530449187,166.55494530449187,254,Groups,TA/TO,Transient-Party,A               ,BB       ,ESP,March,1,2017-02,"(200.0, 300.0]",At_least_one_unseen
+33275,random_forest,Chronological,318.0,158.25,-159.75,159.75,NoAgent,Direct,Direct,Group,D               ,BB       ,PRT,August,2,2017-08,"(300.0, inf]",All_categories_seen
+70340,xgboost,Matched_Size_Control,0.0,157.94082641601562,157.94082641601562,157.94082641601562,9,Online TA,TA/TO,Transient,A               ,SC       ,FRA,April,2,2017-04,"(-inf, 50.0]",All_categories_seen
+70340,random_forest,Matched_Size_Control,0.0,156.67,156.67,156.67,9,Online TA,TA/TO,Transient,A               ,SC       ,FRA,April,2,2017-04,"(-inf, 50.0]",All_categories_seen
+33275,xgboost,Matched_Size_Control,318.0,169.34866333007812,-148.65133666992188,148.65133666992188,NoAgent,Direct,Direct,Group,D               ,BB       ,PRT,August,2,2017-08,"(300.0, inf]",All_categories_seen
+33275,random_forest,Matched_Size_Control,318.0,170.0,-148.0,148.0,NoAgent,Direct,Direct,Group,D               ,BB       ,PRT,August,2,2017-08,"(300.0, inf]",All_categories_seen
+33275,xgboost,Chronological,318.0,170.3564453125,-147.6435546875,147.6435546875,NoAgent,Direct,Direct,Group,D               ,BB       ,PRT,August,2,2017-08,"(300.0, inf]",All_categories_seen
+32616,linear,Matched_Size_Control,166.0,20.890789163722754,-145.10921083627724,145.10921083627724,509,Groups,TA/TO,Transient-Party,A               ,HB       ,PRT,August,2,2017-08,"(150.0, 200.0]",All_categories_seen
+27233,xgboost,Chronological,6.0,150.86473083496094,144.86473083496094,144.86473083496094,195,Offline TA/TO,GDS,Transient,E               ,BB       ,USA,May,1,2017-04,"(-inf, 50.0]",All_categories_seen
+68190,xgboost,Matched_Size_Control,233.0,88.81250762939453,-144.18749237060547,144.18749237060547,NoAgent,Direct,Direct,Transient,A               ,BB       ,AUS,March,2,2017-03,"(200.0, 300.0]",All_categories_seen
+68190,random_forest,Matched_Size_Control,233.0,98.0,-135.0,135.0,NoAgent,Direct,Direct,Transient,A               ,BB       ,AUS,March,2,2017-03,"(200.0, 300.0]",All_categories_seen
+67515,xgboost,Matched_Size_Control,251.0,117.22970581054688,-133.77029418945312,133.77029418945312,254,Groups,TA/TO,Transient-Party,A               ,BB       ,ESP,March,1,2017-02,"(200.0, 300.0]",All_categories_seen
+67488,xgboost,Matched_Size_Control,251.0,117.22970581054688,-133.77029418945312,133.77029418945312,254,Groups,TA/TO,Transient-Party,A               ,BB       ,ESP,March,1,2017-02,"(200.0, 300.0]",All_categories_seen
+73805,xgboost,Matched_Size_Control,12.0,145.12442016601562,133.12442016601562,133.12442016601562,9,Online TA,TA/TO,Transient,A               ,BB       ,GBR,June,2,2017-03,"(-inf, 50.0]",All_categories_seen
+73805,random_forest,Matched_Size_Control,12.0,144.0,132.0,132.0,9,Online TA,TA/TO,Transient,A               ,BB       ,GBR,June,2,2017-03,"(-inf, 50.0]",All_categories_seen
+68190,linear,Matched_Size_Control,233.0,101.78098493913049,-131.2190150608695,131.2190150608695,NoAgent,Direct,Direct,Transient,A               ,BB       ,AUS,March,2,2017-03,"(200.0, 300.0]",All_categories_seen
+72600,linear,Chronological,0.0,130.98522037707596,130.98522037707596,130.98522037707596,NoAgent,Direct,Direct,Transient,A               ,BB       ,PRT,May,2,2017-05,"(-inf, 50.0]",All_categories_seen
+71111,random_forest,Matched_Size_Control,19.09,148.5,129.41,129.41,NoAgent,Direct,Direct,Transient,D               ,BB       ,AGO,April,1,2017-04,"(-inf, 50.0]",All_categories_seen
+71111,xgboost,Matched_Size_Control,19.09,148.42919921875,129.33919921875,129.33919921875,NoAgent,Direct,Direct,Transient,D               ,BB       ,AGO,April,1,2017-04,"(-inf, 50.0]",All_categories_seen
+73805,linear,Chronological,12.0,140.95308967123103,128.95308967123103,128.95308967123103,9,Online TA,TA/TO,Transient,A               ,BB       ,GBR,June,2,2017-03,"(-inf, 50.0]",All_categories_seen
+70703,linear,Chronological,285.0,156.74042278037072,-128.25957721962928,128.25957721962928,14,Direct,Direct,Transient,G               ,BB       ,FIN,April,1,2017-04,"(200.0, 300.0]",All_categories_seen
+72600,random_forest,Matched_Size_Control,0.0,128.0,128.0,128.0,NoAgent,Direct,Direct,Transient,A               ,BB       ,PRT,May,2,2017-05,"(-inf, 50.0]",All_categories_seen
+72600,linear,Matched_Size_Control,0.0,127.97818134845119,127.97818134845119,127.97818134845119,NoAgent,Direct,Direct,Transient,A               ,BB       ,PRT,May,2,2017-05,"(-inf, 50.0]",All_categories_seen
+73805,linear,Matched_Size_Control,12.0,139.15928261962063,127.15928261962063,127.15928261962063,9,Online TA,TA/TO,Transient,A               ,BB       ,GBR,June,2,2017-03,"(-inf, 50.0]",All_categories_seen
+68190,random_forest,Chronological,233.0,106.5,-126.5,126.5,NoAgent,Direct,Direct,Transient,A               ,BB       ,AUS,March,2,2017-03,"(200.0, 300.0]",All_categories_seen
+68190,linear,Chronological,233.0,107.49532262573531,-125.50467737426469,125.50467737426469,NoAgent,Direct,Direct,Transient,A               ,BB       ,AUS,March,2,2017-03,"(200.0, 300.0]",All_categories_seen
+67531,random_forest,Matched_Size_Control,65.0,188.4,123.4,123.4,28,Offline TA/TO,TA/TO,Transient,F               ,BB       ,PRT,March,2,2017-03,"(50.0, 100.0]",All_categories_seen
+72864,random_forest,Chronological,260.0,137.61,-122.38999999999999,122.38999999999999,9,Online TA,TA/TO,Transient,E               ,BB       ,BRA,May,2,2017-04,"(200.0, 300.0]",All_categories_seen
+72600,xgboost,Chronological,0.0,120.9867935180664,120.9867935180664,120.9867935180664,NoAgent,Direct,Direct,Transient,A               ,BB       ,PRT,May,2,2017-05,"(-inf, 50.0]",All_categories_seen
+72600,xgboost,Matched_Size_Control,0.0,120.87195587158203,120.87195587158203,120.87195587158203,NoAgent,Direct,Direct,Transient,A               ,BB       ,PRT,May,2,2017-05,"(-inf, 50.0]",All_categories_seen
+73805,xgboost,Chronological,12.0,130.92129516601562,118.92129516601562,118.92129516601562,9,Online TA,TA/TO,Transient,A               ,BB       ,GBR,June,2,2017-03,"(-inf, 50.0]",All_categories_seen
+67515,linear,Matched_Size_Control,251.0,132.75425952626634,-118.24574047373366,118.24574047373366,254,Groups,TA/TO,Transient-Party,A               ,BB       ,ESP,March,1,2017-02,"(200.0, 300.0]",All_categories_seen
+67488,linear,Matched_Size_Control,251.0,132.75425952626634,-118.24574047373366,118.24574047373366,254,Groups,TA/TO,Transient-Party,A               ,BB       ,ESP,March,1,2017-02,"(200.0, 300.0]",All_categories_seen
+72864,xgboost,Chronological,260.0,141.92950439453125,-118.07049560546875,118.07049560546875,9,Online TA,TA/TO,Transient,E               ,BB       ,BRA,May,2,2017-04,"(200.0, 300.0]",All_categories_seen
+70340,random_forest,Chronological,0.0,118.0,118.0,118.0,9,Online TA,TA/TO,Transient,A               ,SC       ,FRA,April,2,2017-04,"(-inf, 50.0]",All_categories_seen
+68190,xgboost,Chronological,233.0,117.51531219482422,-115.48468780517578,115.48468780517578,NoAgent,Direct,Direct,Transient,A               ,BB       ,AUS,March,2,2017-03,"(200.0, 300.0]",All_categories_seen
+70340,linear,Matched_Size_Control,0.0,115.24050089928103,115.24050089928103,115.24050089928103,9,Online TA,TA/TO,Transient,A               ,SC       ,FRA,April,2,2017-04,"(-inf, 50.0]",All_categories_seen
+73805,random_forest,Chronological,12.0,126.90000000000002,114.90000000000002,114.90000000000002,9,Online TA,TA/TO,Transient,A               ,BB       ,GBR,June,2,2017-03,"(-inf, 50.0]",All_categories_seen
+72834,random_forest,Chronological,313.67,198.90000000000003,-114.76999999999998,114.76999999999998,9,Online TA,TA/TO,Transient,F               ,HB       ,ESP,May,2,2017-03,"(300.0, inf]",All_categories_seen
+70340,xgboost,Chronological,0.0,114.32106018066406,114.32106018066406,114.32106018066406,9,Online TA,TA/TO,Transient,A               ,SC       ,FRA,April,2,2017-04,"(-inf, 50.0]",All_categories_seen
+70340,linear,Chronological,0.0,114.2246271735531,114.2246271735531,114.2246271735531,9,Online TA,TA/TO,Transient,A               ,SC       ,FRA,April,2,2017-04,"(-inf, 50.0]",All_categories_seen
+72600,random_forest,Chronological,0.0,110.0,110.0,110.0,NoAgent,Direct,Direct,Transient,A               ,BB       ,PRT,May,2,2017-05,"(-inf, 50.0]",All_categories_seen
+77284,linear,Chronological,24.0,130.69264806592332,106.69264806592332,106.69264806592332,30,Groups,TA/TO,Transient-Party,A               ,HB       ,PRT,August,1,2017-01,"(-inf, 50.0]",All_categories_seen
+31529,linear,Chronological,177.3,280.683601939443,103.383601939443,103.383601939443,9,Online TA,TA/TO,Transient,E               ,HB       ,USA,July,3,2017-02,"(150.0, 200.0]",All_categories_seen
+71111,random_forest,Chronological,19.09,121.35,102.25999999999999,102.25999999999999,NoAgent,Direct,Direct,Transient,D               ,BB       ,AGO,April,1,2017-04,"(-inf, 50.0]",All_categories_seen
+25342,xgboost,Matched_Size_Control,6.0,108.00599670410156,102.00599670410156,102.00599670410156,37,Groups,TA/TO,Transient-Party,A               ,BB       ,PRT,April,1,2017-02,"(-inf, 50.0]",All_categories_seen
+25346,xgboost,Matched_Size_Control,6.0,108.00599670410156,102.00599670410156,102.00599670410156,37,Groups,TA/TO,Transient-Party,A               ,BB       ,PRT,April,1,2017-02,"(-inf, 50.0]",All_categories_seen
+70703,linear,Matched_Size_Control,285.0,184.49688527632398,-100.50311472367602,100.50311472367602,14,Direct,Direct,Transient,G               ,BB       ,FIN,April,1,2017-04,"(200.0, 300.0]",All_categories_seen
+77284,linear,Matched_Size_Control,24.0,122.59120414474359,98.59120414474359,98.59120414474359,30,Groups,TA/TO,Transient-Party,A               ,HB       ,PRT,August,1,2017-01,"(-inf, 50.0]",All_categories_seen
+75961,random_forest,Chronological,283.0,184.44999999999996,-98.55000000000004,98.55000000000004,14,Direct,Direct,Transient,F               ,BB       ,PRT,July,3,2017-07,"(200.0, 300.0]",All_categories_seen
+71111,xgboost,Chronological,19.09,116.73908233642578,97.64908233642578,97.64908233642578,NoAgent,Direct,Direct,Transient,D               ,BB       ,AGO,April,1,2017-04,"(-inf, 50.0]",All_categories_seen
+28982,xgboost,Chronological,317.5,220.46347045898438,-97.03652954101562,97.03652954101562,8,Online TA,TA/TO,Transient,G               ,BB       ,PRT,May,2,2017-03,"(300.0, inf]",All_categories_seen
+30908,linear,Chronological,189.0,285.2061444340825,96.20614443408249,96.20614443408249,9,Online TA,TA/TO,Transient,E               ,HB       ,BRA,June,3,2017-02,"(150.0, 200.0]",All_categories_seen
+73149,random_forest,Chronological,213.0,117.87,-95.13,95.13,14,Direct,Direct,Transient,A               ,BB       ,ITA,June,2,2017-05,"(200.0, 300.0]",All_categories_seen
+32658,random_forest,Matched_Size_Control,75.0,170.0,95.0,95.0,NoAgent,Direct,Direct,Transient,D               ,BB       ,PRT,August,2,2017-08,"(50.0, 100.0]",All_categories_seen
+24946,random_forest,Chronological,12.0,106.0,94.0,94.0,NoAgent,Direct,Direct,Transient,A               ,BB       ,PRT,March,2,2017-03,"(-inf, 50.0]",All_categories_seen
+71111,linear,Matched_Size_Control,19.09,113.06772616665171,93.9777261666517,93.9777261666517,NoAgent,Direct,Direct,Transient,D               ,BB       ,AGO,April,1,2017-04,"(-inf, 50.0]",All_categories_seen
+78140,random_forest,Matched_Size_Control,6.0,99.0,93.0,93.0,NoAgent,Direct,Direct,Transient-Party,B               ,BB       ,MAR,August,0,2017-08,"(-inf, 50.0]",All_categories_seen
+24946,linear,Chronological,12.0,103.77720172688917,91.77720172688917,91.77720172688917,NoAgent,Direct,Direct,Transient,A               ,BB       ,PRT,March,2,2017-03,"(-inf, 50.0]",All_categories_seen
+24756,linear,Chronological,12.0,103.51613565499856,91.51613565499856,91.51613565499856,NoAgent,Direct,Direct,Transient,A               ,BB       ,PRT,March,2,2017-03,"(-inf, 50.0]",All_categories_seen
+69068,random_forest,Chronological,197.5,106.2,-91.3,91.3,85,Offline TA/TO,TA/TO,Transient,A               ,BB       ,GBR,April,3,2017-03,"(150.0, 200.0]",All_categories_seen
+75961,xgboost,Chronological,283.0,192.29299926757812,-90.70700073242188,90.70700073242188,14,Direct,Direct,Transient,F               ,BB       ,PRT,July,3,2017-07,"(200.0, 300.0]",All_categories_seen
+69068,random_forest,Matched_Size_Control,197.5,107.1,-90.4,90.4,85,Offline TA/TO,TA/TO,Transient,A               ,BB       ,GBR,April,3,2017-03,"(150.0, 200.0]",All_categories_seen
+78140,linear,Matched_Size_Control,6.0,96.30521756611134,90.30521756611134,90.30521756611134,NoAgent,Direct,Direct,Transient-Party,B               ,BB       ,MAR,August,0,2017-08,"(-inf, 50.0]",All_categories_seen
+49228,random_forest,Matched_Size_Control,160.0,250.0,90.0,90.0,NoAgent,Direct,Direct,Transient,F               ,BB       ,ESP,June,1,2017-06,"(150.0, 200.0]",All_categories_seen
+28982,linear,Chronological,317.5,227.8035966431623,-89.69640335683769,89.69640335683769,8,Online TA,TA/TO,Transient,G               ,BB       ,PRT,May,2,2017-03,"(300.0, inf]",All_categories_seen
+69068,linear,Matched_Size_Control,197.5,108.2661259495793,-89.2338740504207,89.2338740504207,85,Offline TA/TO,TA/TO,Transient,A               ,BB       ,GBR,April,3,2017-03,"(150.0, 200.0]",All_categories_seen
+24756,random_forest,Chronological,12.0,101.0,89.0,89.0,NoAgent,Direct,Direct,Transient,A               ,BB       ,PRT,March,2,2017-03,"(-inf, 50.0]",All_categories_seen
+25346,random_forest,Matched_Size_Control,6.0,95.0,89.0,89.0,37,Groups,TA/TO,Transient-Party,A               ,BB       ,PRT,April,1,2017-02,"(-inf, 50.0]",All_categories_seen
+65271,random_forest,Chronological,101.0,12.0,-89.0,89.0,NoAgent,Direct,Direct,Transient,A               ,BB       ,PRT,February,2,2017-02,"(100.0, 150.0]",All_categories_seen
+25342,random_forest,Matched_Size_Control,6.0,95.0,89.0,89.0,37,Groups,TA/TO,Transient-Party,A               ,BB       ,PRT,April,1,2017-02,"(-inf, 50.0]",All_categories_seen
+25342,linear,Chronological,6.0,94.67926654201706,88.67926654201706,88.67926654201706,37,Groups,TA/TO,Transient-Party,A               ,BB       ,PRT,April,1,2017-02,"(-inf, 50.0]",All_categories_seen
+25346,linear,Chronological,6.0,94.67926654201706,88.67926654201706,88.67926654201706,37,Groups,TA/TO,Transient-Party,A               ,BB       ,PRT,April,1,2017-02,"(-inf, 50.0]",All_categories_seen
+69068,linear,Chronological,197.5,109.41865479251206,-88.08134520748794,88.08134520748794,85,Offline TA/TO,TA/TO,Transient,A               ,BB       ,GBR,April,3,2017-03,"(150.0, 200.0]",All_categories_seen
+66048,random_forest,Matched_Size_Control,0.0,88.0,88.0,88.0,NoAgent,Direct,Direct,Transient,A               ,BB       ,PRT,February,1,2017-02,"(-inf, 50.0]",All_categories_seen
+78140,linear,Chronological,6.0,93.87122552454429,87.87122552454429,87.87122552454429,NoAgent,Direct,Direct,Transient-Party,B               ,BB       ,MAR,August,0,2017-08,"(-inf, 50.0]",All_categories_seen
+71111,linear,Chronological,19.09,106.69905678383192,87.60905678383192,87.60905678383192,NoAgent,Direct,Direct,Transient,D               ,BB       ,AGO,April,1,2017-04,"(-inf, 50.0]",All_categories_seen
+31115,random_forest,Chronological,176.1,89.0,-87.1,87.1,14,Direct,Direct,Transient,B               ,BB       ,FRA,June,2,2017-03,"(150.0, 200.0]",All_categories_seen
+72120,xgboost,Chronological,261.0,174.0518035888672,-86.94819641113281,86.94819641113281,9,Online TA,TA/TO,Transient,G               ,BB       ,PRT,May,3,2017-02,"(200.0, 300.0]",All_categories_seen
+25346,linear,Matched_Size_Control,6.0,92.93879894933524,86.93879894933524,86.93879894933524,37,Groups,TA/TO,Transient-Party,A               ,BB       ,PRT,April,1,2017-02,"(-inf, 50.0]",All_categories_seen
+25342,linear,Matched_Size_Control,6.0,92.93879894933524,86.93879894933524,86.93879894933524,37,Groups,TA/TO,Transient-Party,A               ,BB       ,PRT,April,1,2017-02,"(-inf, 50.0]",All_categories_seen
+69068,xgboost,Chronological,197.5,111.69954681396484,-85.80045318603516,85.80045318603516,85,Offline TA/TO,TA/TO,Transient,A               ,BB       ,GBR,April,3,2017-03,"(150.0, 200.0]",All_categories_seen
+32658,random_forest,Chronological,75.0,160.5,85.5,85.5,NoAgent,Direct,Direct,Transient,D               ,BB       ,PRT,August,2,2017-08,"(50.0, 100.0]",All_categories_seen
+78140,xgboost,Matched_Size_Control,6.0,91.40943908691406,85.40943908691406,85.40943908691406,NoAgent,Direct,Direct,Transient-Party,B               ,BB       ,MAR,August,0,2017-08,"(-inf, 50.0]",All_categories_seen
+66048,xgboost,Matched_Size_Control,0.0,85.32019805908203,85.32019805908203,85.32019805908203,NoAgent,Direct,Direct,Transient,A               ,BB       ,PRT,February,1,2017-02,"(-inf, 50.0]",All_categories_seen
+72989,random_forest,Chronological,246.67,161.43,-85.23999999999998,85.23999999999998,9,Online TA,TA/TO,Transient,E               ,BB       ,ITA,May,3,2017-05,"(200.0, 300.0]",All_categories_seen
+66048,xgboost,Chronological,0.0,85.0551986694336,85.0551986694336,85.0551986694336,NoAgent,Direct,Direct,Transient,A               ,BB       ,PRT,February,1,2017-02,"(-inf, 50.0]",All_categories_seen
+72834,xgboost,Chronological,313.67,228.8846435546875,-84.78535644531252,84.78535644531252,9,Online TA,TA/TO,Transient,F               ,HB       ,ESP,May,2,2017-03,"(300.0, inf]",All_categories_seen
+24946,linear,Matched_Size_Control,12.0,96.62142330448948,84.62142330448948,84.62142330448948,NoAgent,Direct,Direct,Transient,A               ,BB       ,PRT,March,2,2017-03,"(-inf, 50.0]",All_categories_seen
+69068,xgboost,Matched_Size_Control,197.5,112.89651489257812,-84.60348510742188,84.60348510742188,85,Offline TA/TO,TA/TO,Transient,A               ,BB       ,GBR,April,3,2017-03,"(150.0, 200.0]",All_categories_seen
+27388,xgboost,Chronological,307.0,222.9378662109375,-84.0621337890625,84.0621337890625,9,Online TA,TA/TO,Transient,F               ,HB       ,CZE,May,2,2017-03,"(300.0, inf]",All_categories_seen
+24756,linear,Matched_Size_Control,12.0,96.00023943123979,84.00023943123979,84.00023943123979,NoAgent,Direct,Direct,Transient,A               ,BB       ,PRT,March,2,2017-03,"(-inf, 50.0]",All_categories_seen
+29238,random_forest,Chronological,215.0,131.4,-83.6,83.6,9,Online TA,TA/TO,Transient,E               ,BB       ,ESP,May,2,2017-04,"(200.0, 300.0]",All_categories_seen
+32502,random_forest,Chronological,230.0,146.7,-83.30000000000001,83.30000000000001,9,Online TA,TA/TO,Transient,E               ,BB       ,QAT,July,3,2017-05,"(200.0, 300.0]",All_categories_seen
+73149,xgboost,Chronological,213.0,129.86004638671875,-83.13995361328125,83.13995361328125,14,Direct,Direct,Transient,A               ,BB       ,ITA,June,2,2017-05,"(200.0, 300.0]",All_categories_seen
+66349,xgboost,Chronological,284.2,201.6105499267578,-82.58945007324218,82.58945007324218,404,Offline TA/TO,TA/TO,Transient,G               ,HB       ,FRA,February,3,2017-01,"(200.0, 300.0]",At_least_one_unseen
+77146,linear,Matched_Size_Control,189.0,106.55797183227708,-82.44202816772292,82.44202816772292,NoAgent,Direct,Direct,Transient,A               ,SC       ,FRA,July,2,2017-07,"(150.0, 200.0]",All_categories_seen
+79056,linear,Chronological,187.2,269.49381552628927,82.29381552628928,82.29381552628928,9,Online TA,TA/TO,Transient,E               ,HB       ,RUS,August,3,2017-02,"(150.0, 200.0]",All_categories_seen
+71761,random_forest,Chronological,222.0,140.0,-82.0,82.0,9,Online TA,TA/TO,Transient,E               ,BB       ,ITA,May,2,2017-03,"(200.0, 300.0]",All_categories_seen
+24756,xgboost,Chronological,12.0,93.54052734375,81.54052734375,81.54052734375,NoAgent,Direct,Direct,Transient,A               ,BB       ,PRT,March,2,2017-03,"(-inf, 50.0]",All_categories_seen
+31945,linear,Chronological,179.1,260.56081984493,81.46081984493,81.46081984493,9,Online TA,TA/TO,Transient,E               ,HB       ,ITA,July,3,2017-01,"(150.0, 200.0]",All_categories_seen
+32149,random_forest,Chronological,223.6,142.165,-81.435,81.435,9,Online TA,TA/TO,Transient,E               ,BB       ,GBR,July,3,2017-05,"(200.0, 300.0]",All_categories_seen
+78601,linear,Chronological,199.77,280.8722276183903,81.10222761839029,81.10222761839029,9,Online TA,TA/TO,Transient,F               ,HB       ,CN,August,2,2017-01,"(150.0, 200.0]",All_categories_seen
+63945,linear,Chronological,0.0,80.77370199587223,80.77370199587223,80.77370199587223,NoAgent,Online TA,TA/TO,Transient,A               ,SC       ,GBR,January,1,2017-01,"(-inf, 50.0]",All_categories_seen
+77487,random_forest,Chronological,249.0,168.3,-80.69999999999999,80.69999999999999,9,Online TA,TA/TO,Transient,D               ,BB       ,SWE,August,3,2017-08,"(200.0, 300.0]",All_categories_seen
+67531,xgboost,Matched_Size_Control,65.0,145.67718505859375,80.67718505859375,80.67718505859375,28,Offline TA/TO,TA/TO,Transient,F               ,BB       ,PRT,March,2,2017-03,"(50.0, 100.0]",All_categories_seen
+29238,xgboost,Chronological,215.0,134.53076171875,-80.46923828125,80.46923828125,9,Online TA,TA/TO,Transient,E               ,BB       ,ESP,May,2,2017-04,"(200.0, 300.0]",All_categories_seen
+32180,random_forest,Chronological,220.0,139.95,-80.05000000000001,80.05000000000001,9,Online TA,TA/TO,Transient,E               ,BB       ,GBR,July,3,2017-04,"(200.0, 300.0]",All_categories_seen
+66048,random_forest,Chronological,0.0,80.0,80.0,80.0,NoAgent,Direct,Direct,Transient,A               ,BB       ,PRT,February,1,2017-02,"(-inf, 50.0]",All_categories_seen
+32149,xgboost,Chronological,223.6,143.69081115722656,-79.90918884277343,79.90918884277343,9,Online TA,TA/TO,Transient,E               ,BB       ,GBR,July,3,2017-05,"(200.0, 300.0]",All_categories_seen
+77146,linear,Chronological,189.0,109.41566958018628,-79.58433041981372,79.58433041981372,NoAgent,Direct,Direct,Transient,A               ,SC       ,FRA,July,2,2017-07,"(150.0, 200.0]",All_categories_seen
+71761,xgboost,Chronological,222.0,142.64454650878906,-79.35545349121094,79.35545349121094,9,Online TA,TA/TO,Transient,E               ,BB       ,ITA,May,2,2017-03,"(200.0, 300.0]",All_categories_seen
+27388,random_forest,Chronological,307.0,228.6,-78.4,78.4,9,Online TA,TA/TO,Transient,F               ,HB       ,CZE,May,2,2017-03,"(300.0, inf]",All_categories_seen
+66048,linear,Chronological,0.0,78.36816084097961,78.36816084097961,78.36816084097961,NoAgent,Direct,Direct,Transient,A               ,BB       ,PRT,February,1,2017-02,"(-inf, 50.0]",All_categories_seen
+63945,xgboost,Chronological,0.0,78.29348754882812,78.29348754882812,78.29348754882812,NoAgent,Online TA,TA/TO,Transient,A               ,SC       ,GBR,January,1,2017-01,"(-inf, 50.0]",All_categories_seen
+70699,xgboost,Matched_Size_Control,135.0,213.178955078125,78.178955078125,78.178955078125,NoAgent,Direct,Direct,Transient,D               ,BB       ,AGO,April,3,2017-04,"(100.0, 150.0]",All_categories_seen
+32502,xgboost,Chronological,230.0,152.21139526367188,-77.78860473632812,77.78860473632812,9,Online TA,TA/TO,Transient,E               ,BB       ,QAT,July,3,2017-05,"(200.0, 300.0]",All_categories_seen
+79056,linear,Matched_Size_Control,187.2,264.9832506875244,77.7832506875244,77.7832506875244,9,Online TA,TA/TO,Transient,E               ,HB       ,RUS,August,3,2017-02,"(150.0, 200.0]",All_categories_seen
+63945,xgboost,Matched_Size_Control,0.0,77.52879333496094,77.52879333496094,77.52879333496094,NoAgent,Online TA,TA/TO,Transient,A               ,SC       ,GBR,January,1,2017-01,"(-inf, 50.0]",All_categories_seen
+69609,random_forest,Chronological,188.0,110.5,-77.5,77.5,9,Online TA,TA/TO,Transient,E               ,BB       ,ESP,April,2,2017-01,"(150.0, 200.0]",All_categories_seen
+24946,xgboost,Chronological,12.0,89.4974365234375,77.4974365234375,77.4974365234375,NoAgent,Direct,Direct,Transient,A               ,BB       ,PRT,March,2,2017-03,"(-inf, 50.0]",All_categories_seen
+24946,random_forest,Matched_Size_Control,12.0,89.1,77.1,77.1,NoAgent,Direct,Direct,Transient,A               ,BB       ,PRT,March,2,2017-03,"(-inf, 50.0]",All_categories_seen
+32098,random_forest,Chronological,219.33,142.5,-76.83000000000001,76.83000000000001,9,Online TA,TA/TO,Transient,E               ,BB       ,USA,July,3,2017-05,"(200.0, 300.0]",All_categories_seen
+77284,random_forest,Matched_Size_Control,24.0,100.6,76.6,76.6,30,Groups,TA/TO,Transient-Party,A               ,HB       ,PRT,August,1,2017-01,"(-inf, 50.0]",All_categories_seen
+66048,linear,Matched_Size_Control,0.0,76.00015340114587,76.00015340114587,76.00015340114587,NoAgent,Direct,Direct,Transient,A               ,BB       ,PRT,February,1,2017-02,"(-inf, 50.0]",All_categories_seen
+63945,linear,Matched_Size_Control,0.0,75.75210511946153,75.75210511946153,75.75210511946153,NoAgent,Online TA,TA/TO,Transient,A               ,SC       ,GBR,January,1,2017-01,"(-inf, 50.0]",All_categories_seen
+73149,linear,Chronological,213.0,137.59006471063486,-75.40993528936514,75.40993528936514,14,Direct,Direct,Transient,A               ,BB       ,ITA,June,2,2017-05,"(200.0, 300.0]",All_categories_seen
+74223,random_forest,Matched_Size_Control,225.0,149.75,-75.25,75.25,9,Online TA,TA/TO,Transient,A               ,HB       ,DEU,June,2,2017-04,"(200.0, 300.0]",All_categories_seen
+30908,linear,Matched_Size_Control,189.0,264.06213866998127,75.06213866998127,75.06213866998127,9,Online TA,TA/TO,Transient,E               ,HB       ,BRA,June,3,2017-02,"(150.0, 200.0]",All_categories_seen
+75481,xgboost,Chronological,338.0,263.0668640136719,-74.93313598632812,74.93313598632812,14,Direct,Direct,Transient,G               ,HB       ,ROU,July,2,2017-06,"(300.0, inf]",All_categories_seen
+31115,xgboost,Chronological,176.1,101.2415771484375,-74.8584228515625,74.8584228515625,14,Direct,Direct,Transient,B               ,BB       ,FRA,June,2,2017-03,"(150.0, 200.0]",All_categories_seen
+31529,linear,Matched_Size_Control,177.3,252.09741105322854,74.79741105322853,74.79741105322853,9,Online TA,TA/TO,Transient,E               ,HB       ,USA,July,3,2017-02,"(150.0, 200.0]",All_categories_seen
+73603,xgboost,Chronological,181.67,107.47926330566406,-74.19073669433592,74.19073669433592,14,Direct,Direct,Transient,A               ,BB       ,GBR,June,2,2017-05,"(150.0, 200.0]",All_categories_seen
+71703,xgboost,Chronological,213.33,139.21142578125,-74.11857421875001,74.11857421875001,9,Online TA,TA/TO,Transient-Party,A               ,BB       ,ESP,May,2,2017-04,"(200.0, 300.0]",All_categories_seen
+72864,linear,Matched_Size_Control,260.0,186.00118607085165,-73.99881392914835,73.99881392914835,9,Online TA,TA/TO,Transient,E               ,BB       ,BRA,May,2,2017-04,"(200.0, 300.0]",All_categories_seen
+73868,linear,Chronological,98.1,171.96467836863005,73.86467836863005,73.86467836863005,52,Offline TA/TO,TA/TO,Transient,D               ,BB       ,BRA,June,2,2017-02,"(50.0, 100.0]",All_categories_seen
+64819,random_forest,Matched_Size_Control,6.0,79.74,73.74,73.74,NoAgent,Direct,Direct,Transient-Party,B               ,BB       ,PRT,January,0,2017-01,"(-inf, 50.0]",All_categories_seen
+67515,random_forest,Matched_Size_Control,251.0,178.0,-73.0,73.0,254,Groups,TA/TO,Transient-Party,A               ,BB       ,ESP,March,1,2017-02,"(200.0, 300.0]",All_categories_seen
+67488,random_forest,Matched_Size_Control,251.0,178.0,-73.0,73.0,254,Groups,TA/TO,Transient-Party,A               ,BB       ,ESP,March,1,2017-02,"(200.0, 300.0]",All_categories_seen
+78601,linear,Matched_Size_Control,199.77,272.15179069141965,72.38179069141964,72.38179069141964,9,Online TA,TA/TO,Transient,F               ,HB       ,CN,August,2,2017-01,"(150.0, 200.0]",All_categories_seen
+69243,linear,Chronological,189.0,261.0630051124461,72.06300511244609,72.06300511244609,9,Online TA,TA/TO,Transient,E               ,HB       ,GBR,April,3,2017-01,"(150.0, 200.0]",All_categories_seen
+69244,linear,Chronological,189.0,261.0630051124461,72.06300511244609,72.06300511244609,9,Online TA,TA/TO,Transient,E               ,HB       ,GBR,April,3,2017-01,"(150.0, 200.0]",All_categories_seen
+73149,linear,Matched_Size_Control,213.0,141.22333532083084,-71.77666467916916,71.77666467916916,14,Direct,Direct,Transient,A               ,BB       ,ITA,June,2,2017-05,"(200.0, 300.0]",All_categories_seen
+64023,random_forest,Matched_Size_Control,9.0,80.0,71.0,71.0,NoAgent,Online TA,Direct,Transient,A               ,BB       ,PRT,January,1,2017-01,"(-inf, 50.0]",All_categories_seen
+72834,random_forest,Matched_Size_Control,313.67,242.86,-70.81,70.81,9,Online TA,TA/TO,Transient,F               ,HB       ,ESP,May,2,2017-03,"(300.0, inf]",All_categories_seen
+73149,random_forest,Matched_Size_Control,213.0,143.33,-69.66999999999999,69.66999999999999,14,Direct,Direct,Transient,A               ,BB       ,ITA,June,2,2017-05,"(200.0, 300.0]",All_categories_seen
+49228,xgboost,Matched_Size_Control,160.0,228.55487060546875,68.55487060546875,68.55487060546875,NoAgent,Direct,Direct,Transient,F               ,BB       ,ESP,June,1,2017-06,"(150.0, 200.0]",All_categories_seen
+70699,random_forest,Matched_Size_Control,135.0,203.5,68.5,68.5,NoAgent,Direct,Direct,Transient,D               ,BB       ,AGO,April,3,2017-04,"(100.0, 150.0]",All_categories_seen
+77284,xgboost,Matched_Size_Control,24.0,91.9131851196289,67.9131851196289,67.9131851196289,30,Groups,TA/TO,Transient-Party,A               ,HB       ,PRT,August,1,2017-01,"(-inf, 50.0]",All_categories_seen
+39608,linear,Matched_Size_Control,75.0,142.2663416018215,67.2663416018215,67.2663416018215,NoAgent,Direct,Direct,Transient,F               ,BB       ,PRT,March,2,2017-03,"(50.0, 100.0]",All_categories_seen
+63945,random_forest,Matched_Size_Control,0.0,67.0,67.0,67.0,NoAgent,Online TA,TA/TO,Transient,A               ,SC       ,GBR,January,1,2017-01,"(-inf, 50.0]",All_categories_seen
+77119,xgboost,Matched_Size_Control,138.0,204.88153076171875,66.88153076171875,66.88153076171875,9,Online TA,TA/TO,Transient,D               ,BB       ,PRT,July,3,2017-07,"(100.0, 150.0]",All_categories_seen
+71703,linear,Matched_Size_Control,213.33,146.50109966111154,-66.82890033888847,66.82890033888847,9,Online TA,TA/TO,Transient-Party,A               ,BB       ,ESP,May,2,2017-04,"(200.0, 300.0]",All_categories_seen
+72834,xgboost,Matched_Size_Control,313.67,247.11386108398438,-66.55613891601564,66.55613891601564,9,Online TA,TA/TO,Transient,F               ,HB       ,ESP,May,2,2017-03,"(300.0, inf]",All_categories_seen
+32658,xgboost,Matched_Size_Control,75.0,140.79330444335938,65.79330444335938,65.79330444335938,NoAgent,Direct,Direct,Transient,D               ,BB       ,PRT,August,2,2017-08,"(50.0, 100.0]",All_categories_seen
+28982,linear,Matched_Size_Control,317.5,252.04827571602553,-65.45172428397447,65.45172428397447,8,Online TA,TA/TO,Transient,G               ,BB       ,PRT,May,2,2017-03,"(300.0, inf]",All_categories_seen
+77097,random_forest,Matched_Size_Control,95.0,160.0,65.0,65.0,NoAgent,Direct,Direct,Transient,D               ,BB       ,PRT,July,2,2017-07,"(50.0, 100.0]",All_categories_seen
+75481,random_forest,Matched_Size_Control,338.0,273.0,-65.0,65.0,14,Direct,Direct,Transient,G               ,HB       ,ROU,July,2,2017-06,"(300.0, inf]",All_categories_seen
+73855,xgboost,Matched_Size_Control,78.0,142.1962432861328,64.19624328613281,64.19624328613281,NoAgent,Direct,Direct,Transient,D               ,BB       ,USA,June,2,2017-04,"(50.0, 100.0]",All_categories_seen
+78135,random_forest,Matched_Size_Control,199.0,135.0,-64.0,64.0,9,Online TA,TA/TO,Transient-Party,A               ,BB       ,PRT,August,2,2017-08,"(150.0, 200.0]",All_categories_seen
+77146,xgboost,Matched_Size_Control,189.0,125.69154357910156,-63.30845642089844,63.30845642089844,NoAgent,Direct,Direct,Transient,A               ,SC       ,FRA,July,2,2017-07,"(150.0, 200.0]",All_categories_seen
+30921,random_forest,Matched_Size_Control,252.0,189.0,-63.0,63.0,9,Online TA,TA/TO,Transient,F               ,HB       ,ESP,June,2,2017-01,"(200.0, 300.0]",All_categories_seen
+66349,xgboost,Matched_Size_Control,284.2,221.7353515625,-62.46464843749999,62.46464843749999,404,Offline TA/TO,TA/TO,Transient,G               ,HB       ,FRA,February,3,2017-01,"(200.0, 300.0]",At_least_one_unseen
+64023,xgboost,Matched_Size_Control,9.0,70.35501861572266,61.355018615722656,61.355018615722656,NoAgent,Online TA,Direct,Transient,A               ,BB       ,PRT,January,1,2017-01,"(-inf, 50.0]",All_categories_seen
+73187,xgboost,Matched_Size_Control,0.0,61.12953567504883,61.12953567504883,61.12953567504883,45,Complementary,Direct,Transient,G               ,BB       ,PRT,June,2,2017-06,"(-inf, 50.0]",All_categories_seen
+73149,xgboost,Matched_Size_Control,213.0,153.49830627441406,-59.50169372558594,59.50169372558594,14,Direct,Direct,Transient,A               ,BB       ,ITA,June,2,2017-05,"(200.0, 300.0]",All_categories_seen
+77011,xgboost,Matched_Size_Control,125.0,181.93341064453125,56.93341064453125,56.93341064453125,NoAgent,Direct,Direct,Transient,E               ,BB       ,MEX,July,2,2017-07,"(100.0, 150.0]",All_categories_seen
+24946,xgboost,Matched_Size_Control,12.0,67.70854187011719,55.70854187011719,55.70854187011719,NoAgent,Direct,Direct,Transient,A               ,BB       ,PRT,March,2,2017-03,"(-inf, 50.0]",All_categories_seen

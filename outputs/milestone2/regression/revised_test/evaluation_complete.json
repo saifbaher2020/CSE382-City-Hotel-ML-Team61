@@ -1,0 +1,12 @@
+{
+  "status": "COMPLETE",
+  "evaluation_type": "Post-test robustness assessment",
+  "independent_test": false,
+  "test_rows": 11261,
+  "additional_test_exclusions": 0,
+  "models_retrained": 0,
+  "original_models_preserved": true,
+  "original_test_results_preserved": true,
+  "primary_model": "Median_RF",
+  "alternative_model": "XGB_Huber_20"
+}

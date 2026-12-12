@@ -16,7 +16,10 @@ env/
 *.joblib
 
 # Generated artifacts
-artifacts/
+/artifacts/*
+!/artifacts/regression/
+/artifacts/regression/*
+!/artifacts/regression/README.md
 
 # Temporary and archive files
 *.tmp
@@ -32,3 +35,18 @@ Thumbs.db
 
 # Python test caches
 .pytest_cache/
+# Regression local artifacts
+*.pickle
+*.pt
+*.pth
+*.onnx
+*.keras
+*.h5
+*.db
+*.db-wal
+*.db-shm
+/archive/
+.env.*
+/*_output.txt
+/*_audit.txt
+/*_inventory.txt

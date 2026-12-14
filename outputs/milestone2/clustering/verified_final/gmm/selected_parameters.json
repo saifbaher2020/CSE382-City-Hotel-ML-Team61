@@ -1,0 +1,10 @@
+{
+  "configuration": "spherical_k4",
+  "components": 4,
+  "covariance_type": "spherical",
+  "n_init": 5,
+  "max_iter": 200,
+  "random_state": 42,
+  "reason": "Four interpretable booking segments, lowest shortlist DBI, and no tiny validation segment.",
+  "scores_are_on_validation": true
+}

@@ -1,0 +1,12 @@
+{
+  "candidate": "k7_1024",
+  "model_parameters": {
+    "n_clusters": 7,
+    "batch_size": 1024,
+    "n_init": 10,
+    "max_iter": 100,
+    "random_state": 42
+  },
+  "selection": "K7 balances separation, stability, and a meaningful rare baby-booking segment.",
+  "verify_5000_used_for_selection": false
+}

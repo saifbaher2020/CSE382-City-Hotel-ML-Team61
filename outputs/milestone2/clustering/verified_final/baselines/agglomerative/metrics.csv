@@ -1,0 +1,2 @@
+Algorithm,K,Evaluation,Rows,Seed,Silhouette,DBI
+Ward agglomerative,3,training sample,5000,42,0.21468862155390975,1.3890536583338708

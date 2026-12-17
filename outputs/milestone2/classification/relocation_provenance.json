@@ -1,0 +1,35 @@
+{
+  "note": "Path-only integration adaptations. Historical final-test source/selection hashes refer to original snapshots; numerical metrics and prediction files are unchanged. No retraining or test re-evaluation.",
+  "files": [
+    {
+      "path": "outputs/milestone2/classification/baselines/20261208_181902_422603/configuration.json",
+      "original_sha256": "8542aecef11bedd647a73b67709929c2078e7d25cbeeafd3842385d4b40b09ed",
+      "reason": "Replace laptop-specific paths with repository-relative metadata."
+    },
+    {
+      "path": "outputs/milestone2/classification/comparison/20261208_203547_871143/all_models_comparison.csv",
+      "original_sha256": "1a7b922189129d53feee35d44a9051f4648afa93392676efc21dd2119ff22ed2",
+      "reason": "Replace laptop-specific paths with repository-relative metadata."
+    },
+    {
+      "path": "outputs/milestone2/classification/comparison/20261208_203547_871143/sources.json",
+      "original_sha256": "4fe4162ed27bbaadaba74fa88f7b3465f9f47cdef402b4c5f72c1ce46942e540",
+      "reason": "Replace laptop-specific paths with repository-relative metadata."
+    },
+    {
+      "path": "outputs/milestone2/classification/tuning/20261208_183927_656953/configuration.json",
+      "original_sha256": "a0e5f2da1d4ed44059497b81391ba10a3a352f350bfd8071f9e2e7603bcd0ee4",
+      "reason": "Replace laptop-specific paths with repository-relative metadata."
+    },
+    {
+      "path": "outputs/milestone2/classification/tuning/20261208_184215_974878/configuration.json",
+      "original_sha256": "20778f849fb431043bbf2c1c02725362ac712ac92dcc264779245d9f00b09aaa",
+      "reason": "Replace laptop-specific paths with repository-relative metadata."
+    },
+    {
+      "path": "outputs/milestone2/classification/tuning/20261208_185120_180142/configuration.json",
+      "original_sha256": "4b684fd8395cd66298fc8c200bcc67c3be47cc255b945786db6fbaa76473f54a",
+      "reason": "Replace laptop-specific paths with repository-relative metadata."
+    }
+  ]
+}

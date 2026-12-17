@@ -1,0 +1,60 @@
+{
+  "seed": 42,
+  "cv_folds": 5,
+  "selection_metric": "F1",
+  "threshold": 0.5,
+  "smoke": false,
+  "features": [
+    "LeadTime",
+    "ArrivalDateYear",
+    "ArrivalDateMonth",
+    "ArrivalDateWeekNumber",
+    "ArrivalDateDayOfMonth",
+    "StaysInWeekendNights",
+    "StaysInWeekNights",
+    "Adults",
+    "Children",
+    "Babies",
+    "Meal",
+    "Country",
+    "MarketSegment",
+    "DistributionChannel",
+    "ReservedRoomType",
+    "CustomerType",
+    "HasCompany",
+    "AgentCategory"
+  ],
+  "shared_project": ".",
+  "search_spaces": {
+    "logistic_regression": {
+      "model__C": [
+        0.01,
+        0.1,
+        1,
+        10
+      ],
+      "model__class_weight": [
+        null,
+        "balanced"
+      ]
+    }
+  },
+  "models": {
+    "logistic_regression": {
+      "C": 1.0,
+      "class_weight": null,
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": 0.0,
+      "max_iter": 2000,
+      "n_jobs": null,
+      "penalty": "deprecated",
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    }
+  }
+}

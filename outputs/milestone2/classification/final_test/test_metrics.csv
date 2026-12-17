@@ -1,0 +1,2 @@
+Model,TestRows,InputFeatures,Threshold,Accuracy,Precision,Recall,F1,ROC_AUC,AveragePrecision,TrueNegatives,FalsePositives,FalseNegatives,TruePositives,PredictionSeconds
+Tuned Random Forest,11261,18,0.5,0.791936772933132,0.737544838581108,0.7829490162894013,0.759569009748589,0.8987357241343048,0.878428170032048,5217,1317,1026,3701,0.56854949999979

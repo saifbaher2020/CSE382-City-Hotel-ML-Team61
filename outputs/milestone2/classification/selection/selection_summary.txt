@@ -1,0 +1,8 @@
+Selected classifier: Tuned Random Forest
+Reason: highest mean grouped CV F1 among all six substantive baseline/tuned candidates.
+Settings: 200 trees, maximum depth 20, minimum leaf size 1, balanced class weights, random seed 42.
+Mean CV F1: 76.47%; validation F1: 78.45%; validation recall: 83.09%.
+Decision threshold: probability >= 0.5 predicts cancellation.
+The existing fitted pipeline is retained. No retraining or test evaluation was performed.
+Keep the selection JSON with the model so later evaluation uses the exact selected pipeline.
+PCA/LDA is a separate teammate workstream; this selection uses the original optimized feature representation.

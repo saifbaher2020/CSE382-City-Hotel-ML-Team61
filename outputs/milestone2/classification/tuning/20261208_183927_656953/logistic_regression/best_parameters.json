@@ -1,0 +1,9 @@
+{
+  "best_params": {
+    "model__C": 0.1,
+    "model__class_weight": "balanced"
+  },
+  "best_cv_f1": 0.7150748659872913,
+  "selection_metric": "F1",
+  "smoke": false
+}

@@ -1,0 +1,18 @@
+Classification comparison - validation and grouped CV only
+
+                         Label  Accuracy  Precision  Recall     F1  ROC_AUC  CV_F1_Mean
+              Dummy - Baseline    0.5814     0.0000  0.0000 0.0000   0.5000      0.0000
+Logistic Regression - Baseline    0.7749     0.7727  0.6550 0.7090   0.8548      0.6943
+   Logistic Regression - Tuned    0.7684     0.7159  0.7409 0.7282   0.8545      0.7151
+      Decision Tree - Baseline    0.7658     0.7219  0.7166 0.7192   0.7644      0.7202
+         Decision Tree - Tuned    0.7759     0.7052  0.7985 0.7489   0.8740      0.7471
+      Random Forest - Baseline    0.8107     0.7976  0.7341 0.7646   0.8969      0.7411
+         Random Forest - Tuned    0.8089     0.7431  0.8309 0.7845   0.9056      0.7647
+
+Leading candidate by mean grouped CV F1: Random Forest - Tuned
+Mean CV F1: 0.7647; validation F1: 0.7845
+Tuning gains and training-versus-CV gaps are descriptive; they are not statistical significance tests.
+Fold preprocessing was fitted on training folds only in the original training scripts.
+Class weighting can increase recall while reducing precision or accuracy.
+PCA/LDA coordination, final selection, and final-test evaluation remain separate steps.
+This script reads saved metrics and validation predictions. No models were loaded or retrained; no test evaluation was performed.

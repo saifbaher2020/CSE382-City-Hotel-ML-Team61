@@ -1,0 +1,32 @@
+{
+  "logistic_regression": {
+    "best_params": {
+      "model__C": 0.1,
+      "model__class_weight": "balanced"
+    },
+    "best_cv_f1": 0.7150748659872913,
+    "selection_metric": "F1",
+    "smoke": false
+  },
+  "decision_tree": {
+    "best_params": {
+      "model__class_weight": "balanced",
+      "model__max_depth": 10,
+      "model__min_samples_leaf": 1
+    },
+    "best_cv_f1": 0.7470934740081908,
+    "selection_metric": "F1",
+    "smoke": false
+  },
+  "random_forest": {
+    "best_params": {
+      "model__class_weight": "balanced",
+      "model__max_depth": 20,
+      "model__min_samples_leaf": 1,
+      "model__n_estimators": 200
+    },
+    "best_cv_f1": 0.7647465662284085,
+    "selection_metric": "F1",
+    "smoke": false
+  }
+}

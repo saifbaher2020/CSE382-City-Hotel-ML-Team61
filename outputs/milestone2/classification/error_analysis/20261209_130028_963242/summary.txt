@@ -1,0 +1,16 @@
+      Dimension       Group  Rows   TP   TN   FP  FN  ActualCanceled  ActualNotCanceled  ErrorRate  Precision  Recall     F1  FalsePositiveRate  FalseNegativeRate  AdequateSupport
+  LeadTimeGroup    0-7 days  1419   33 1235    5 146             179               1240     0.1064     0.8684  0.1844 0.3041             0.0040             0.8156             True
+  LeadTimeGroup   8-30 days  1785  281 1084  166 254             535               1250     0.2353     0.6286  0.5252 0.5723             0.1328             0.4748             True
+  LeadTimeGroup  31-90 days  3148 1026 1385  542 195            1221               1927     0.2341     0.6543  0.8403 0.7357             0.2813             0.1597             True
+  LeadTimeGroup 91-180 days  2424 1089  805  392 138            1227               1197     0.2186     0.7353  0.8875 0.8043             0.3275             0.1125             True
+  LeadTimeGroup   181+ days  2508 1496  694  252  66            1562                946     0.1268     0.8558  0.9577 0.9039             0.2664             0.0423             True
+StayLengthGroup     1 night  1942  439 1129  137 237             676               1266     0.1926     0.7622  0.6494 0.7013             0.1082             0.3506             True
+StayLengthGroup  2-3 nights  5908 2348 2544  667 349            2697               3211     0.1720     0.7788  0.8706 0.8221             0.2077             0.1294             True
+StayLengthGroup  4-7 nights  3257 1057 1478  516 206            1263               1994     0.2217     0.6720  0.8369 0.7454             0.2588             0.1631             True
+StayLengthGroup   8+ nights   177   81   52   37   7              88                 89     0.2486     0.6864  0.9205 0.7864             0.4157             0.0795             True
+ BookingChannel   Corporate   524   88  377   11  48             136                388     0.1126     0.8889  0.6471 0.7489             0.0284             0.3529             True
+ BookingChannel      Direct   951   44  773    2 132             176                775     0.1409     0.9565  0.2500 0.3964             0.0026             0.7500             True
+ BookingChannel         GDS    25    1   20    0   4               5                 20     0.1600     1.0000  0.2000 0.3333             0.0000             0.8000            False
+ BookingChannel       TA/TO  9784 3792 4033 1344 615            4407               5377     0.2002     0.7383  0.8604 0.7947             0.2500             0.1396             True
+
+Descriptive subgroup analysis only. No causal claims, significance tests, threshold changes or model changes. Zero denominators are blank/undefined.

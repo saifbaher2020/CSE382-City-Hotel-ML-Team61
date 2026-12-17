@@ -1,0 +1,127 @@
+{
+  "selected_at": "2026-12-08T20:41:18.783539+02:00",
+  "task": "classification",
+  "target": "IsCanceled",
+  "labels": {
+    "0": "Not canceled",
+    "1": "Canceled"
+  },
+  "selected_model": "random_forest",
+  "stage": "Tuned",
+  "representation": "18 optimized input features; no PCA or LDA",
+  "selection_metric": "Mean 5-fold grouped cross-validation F1",
+  "selection_reason": "Highest mean grouped CV F1 among the three baseline and three tuned classifiers.",
+  "mean_cv_f1": 0.7647465662284085,
+  "cv_f1_sample_std": 0.012099937506401252,
+  "validation_metrics": {
+    "Accuracy": 0.8089330024813896,
+    "Precision": 0.7430897387353276,
+    "Recall": 0.8308636748518204,
+    "F1": 0.7845292824305417,
+    "ROC_AUC": 0.9055962611780012,
+    "AveragePrecision": 0.8876121760999547
+  },
+  "hyperparameters": {
+    "n_estimators": 200,
+    "max_depth": 20,
+    "min_samples_leaf": 1,
+    "class_weight": "balanced",
+    "random_state": 42,
+    "n_jobs": 2
+  },
+  "all_estimator_parameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": "balanced",
+    "criterion": "gini",
+    "max_depth": 20,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 200,
+    "n_jobs": 2,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "threshold": 0.5,
+  "prediction_rule": "IsCanceled = 1 when probability >= 0.5",
+  "features": [
+    "LeadTime",
+    "ArrivalDateYear",
+    "ArrivalDateMonth",
+    "ArrivalDateWeekNumber",
+    "ArrivalDateDayOfMonth",
+    "StaysInWeekendNights",
+    "StaysInWeekNights",
+    "Adults",
+    "Children",
+    "Babies",
+    "Meal",
+    "Country",
+    "MarketSegment",
+    "DistributionChannel",
+    "ReservedRoomType",
+    "CustomerType",
+    "HasCompany",
+    "AgentCategory"
+  ],
+  "training_rows": 56354,
+  "validation_rows": 11284,
+  "training_policy": "Use the existing pipeline fitted on the original training partition only; no train-plus-validation refit.",
+  "pipeline_path_relative_to_classification": "outputs/milestone2/classification/tuning/20261208_185120_180142/random_forest/pipeline.joblib",
+  "pipeline_sha256": "367e8344be02c849de7dc1f5d927267153fdda036bbb7730721093c68539a118",
+  "comparison_path_relative_to_classification": "outputs/milestone2/classification/comparison/20261208_203547_871143/all_models_comparison.csv",
+  "comparison_sha256": "001195bc142d10784aa4201a16ed55456cdf0df9faee3a5715cf74e3dc20f190",
+  "dataset_sha256": "6796f5b9b2b9e7281662b29730fc2880f8e614107d0d14d09be2ede1a6e605a4",
+  "split_assignments_sha256": "5ac04ffb7b59d4c90d8b0e0088780e21780e032a33d36712107d851bf532efc2",
+  "feature_preparation": "Use shared optimized_pipeline.prepare_features(\"classification\", raw_bookings) before pipeline.predict_proba; raw inputs must include Agent and Company.",
+  "ranking": [
+    {
+      "model": "random_forest",
+      "stage": "Tuned",
+      "mean_cv_f1": 0.7647465662284085
+    },
+    {
+      "model": "decision_tree",
+      "stage": "Tuned",
+      "mean_cv_f1": 0.7470934740081908
+    },
+    {
+      "model": "random_forest",
+      "stage": "Baseline",
+      "mean_cv_f1": 0.7411399795556742
+    },
+    {
+      "model": "decision_tree",
+      "stage": "Baseline",
+      "mean_cv_f1": 0.720221141738573
+    },
+    {
+      "model": "logistic_regression",
+      "stage": "Tuned",
+      "mean_cv_f1": 0.7150748659872913
+    },
+    {
+      "model": "logistic_regression",
+      "stage": "Baseline",
+      "mean_cv_f1": 0.6942563783936077
+    }
+  ],
+  "limitations": [
+    "Mean fold training F1 0.8739 versus held-out CV F1 0.7647 suggests residual overfitting.",
+    "Feature timing, including Agent and Company, remains conditional on availability at prediction time.",
+    "Best-search CV scores are selection results, not an independent final performance estimate."
+  ],
+  "model_retrained": false,
+  "classification_test_evaluated": false,
+  "test_used_for_selection": false,
+  "environment_lock": "requirements-classification-lock.txt",
+  "path_base": "repository root; path-field names retained for compatibility with the original evaluator"
+}

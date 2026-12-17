@@ -1,0 +1,17 @@
+{
+  "selected_model": "random_forest",
+  "pipeline_sha256": "367e8344be02c849de7dc1f5d927267153fdda036bbb7730721093c68539a118",
+  "selection_sha256": "e5ba16fd8078001192f6cc604b6c1a6a8ecc26e26f1ab7a9a620e8b7e08a241d",
+  "dataset_sha256": "6796f5b9b2b9e7281662b29730fc2880f8e614107d0d14d09be2ede1a6e605a4",
+  "splits_sha256": "5ac04ffb7b59d4c90d8b0e0088780e21780e032a33d36712107d851bf532efc2",
+  "eligibility_sha256": "a9649dcb5242c9253e0f9637d255c3da5ed0a788c5a499ad1bcc96105cb751d0",
+  "threshold": 0.5,
+  "test_rows": 11261,
+  "training_performed": false,
+  "test_used_for_selection": false,
+  "completed": true,
+  "completed_at": "2026-12-08T20:45:56.355555+02:00",
+  "script_sha256": "7e00f798b99b49325f76c57307834e11bb44be4472cafb7c8e050a651a3034cd",
+  "predictions_sha256": "326793cfa12860e1788aeb6528c19fcf0cff1ba184583bd2c3ff811be021ae04",
+  "metrics_sha256": "41bcde77f4fa8c5a6d1acea45418ab946d7c30ef83ff284131f15a7d08eec18f"
+}

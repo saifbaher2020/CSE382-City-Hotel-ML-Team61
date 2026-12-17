@@ -1,0 +1,15 @@
+{
+  "partition": "Validation",
+  "rows": 11284,
+  "threshold": 0.5,
+  "counts": {
+    "TP": 3925,
+    "TN": 5203,
+    "FP": 1357,
+    "FN": 799
+  },
+  "predictions_sha256": "f5037b43b5178132bd242e6dbc4e4389ffb1136aa2ffed11b988544d99700eb5",
+  "training_performed": false,
+  "test_evaluated": false,
+  "notes": "Descriptive subgroup analysis only. No causal claims, significance tests, threshold changes or model changes. Zero denominators are blank/undefined."
+}

@@ -1,0 +1,8 @@
+Model,Stage,TrueNegatives,FalsePositives,FalseNegatives,TruePositives
+dummy,Baseline,6560,0,4724,0
+logistic_regression,Baseline,5650,910,1630,3094
+logistic_regression,Tuned,5171,1389,1224,3500
+decision_tree,Baseline,5256,1304,1339,3385
+decision_tree,Tuned,4983,1577,952,3772
+random_forest,Baseline,5680,880,1256,3468
+random_forest,Tuned,5203,1357,799,3925

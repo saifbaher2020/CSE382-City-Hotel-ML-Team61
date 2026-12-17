@@ -1,0 +1,14 @@
+Final classification test evaluation: selected tuned Random Forest
+
+              Model  TestRows  InputFeatures  Threshold  Accuracy  Precision  Recall     F1  ROC_AUC  AveragePrecision  TrueNegatives  FalsePositives  FalseNegatives  TruePositives  PredictionSeconds
+Tuned Random Forest     11261             18        0.5    0.7919     0.7375  0.7829 0.7596   0.8987            0.8784           5217            1317            1026           3701             0.5685
+
+Validation versus test:
+ Partition  Accuracy  Precision  Recall     F1  ROC_AUC  AveragePrecision
+Validation    0.8089     0.7431  0.8309 0.7845   0.9056            0.8876
+      Test    0.7919     0.7375  0.7829 0.7596   0.8987            0.8784
+
+The selected model and threshold were fixed before test evaluation. No model was retrained.
+Test performance is now known; do not use this same test set to tune settings or select a replacement model.
+The model selection file is a historical snapshot; evaluation_complete.json records the completed test evaluation.
+Original data and frozen assignments remain in the shared Milestone1 repository; their fingerprints are in evaluation_manifest.json.

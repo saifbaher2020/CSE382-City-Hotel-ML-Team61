@@ -1,0 +1,17 @@
+{
+  "Algorithm": "Agglomerative Clustering",
+  "SelectedCandidate": "ward_k4",
+  "Linkage": "ward",
+  "Metric": "euclidean",
+  "Clusters": 4,
+  "ProfileSampleRows": 5000,
+  "RandomSeed": 42,
+  "Mean5000Silhouette": 0.21848180000169307,
+  "Min5000Silhouette": 0.21081731246186938,
+  "Max5000LargestPercent": 74.12,
+  "Min5000SmallestCount": 1,
+  "SelectionReason": "More interpretable booking segments and lower worst-case cluster concentration than Ward K3.",
+  "Limitation": "Lower mean silhouette than Ward K3. Singleton sensitivity remains.",
+  "NativePredictionSupported": false,
+  "AdditionalTrainingPerformed": false
+}

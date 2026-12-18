@@ -1,0 +1,20 @@
+{
+  "LeadTime": 7.0,
+  "ArrivalDateYear": 2015.0,
+  "ArrivalDateMonth": "July",
+  "ArrivalDateWeekNumber": 27.0,
+  "ArrivalDateDayOfMonth": 1.0,
+  "StaysInWeekendNights": 0.0,
+  "StaysInWeekNights": 2.0,
+  "Adults": 1.0,
+  "Children": 0.0,
+  "Babies": 0.0,
+  "Meal": "HB       ",
+  "Country": "PRT",
+  "MarketSegment": "Offline TA/TO",
+  "DistributionChannel": "TA/TO",
+  "ReservedRoomType": "A               ",
+  "CustomerType": "Transient",
+  "Agent": "          6",
+  "Company": "       NULL"
+}

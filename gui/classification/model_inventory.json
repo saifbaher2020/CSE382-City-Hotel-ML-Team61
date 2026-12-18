@@ -1,0 +1,160 @@
+{
+  "selected_rf": {
+    "archive_path": "outputs/milestone2/classification/tuning/20261208_185120_180142/random_forest/pipeline.joblib",
+    "sha256": "367e8344be02c849de7dc1f5d927267153fdda036bbb7730721093c68539a118",
+    "estimator": "RandomForestClassifier",
+    "fitted_parameters": {
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "class_weight": "balanced",
+      "criterion": "gini",
+      "max_depth": 20,
+      "max_features": "sqrt",
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 200,
+      "n_jobs": 2,
+      "oob_score": false,
+      "random_state": 42,
+      "verbose": 0,
+      "warm_start": false
+    }
+  },
+  "tuned_lr": {
+    "archive_path": "outputs/milestone2/classification/tuning/20261208_183927_656953/logistic_regression/pipeline.joblib",
+    "sha256": "4631621fad51697ebf64dc39c89f2b85752e117ac5ff5473ec6d919b771226e4",
+    "estimator": "LogisticRegression",
+    "fitted_parameters": {
+      "C": 0.1,
+      "class_weight": "balanced",
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": 0.0,
+      "max_iter": 2000,
+      "n_jobs": null,
+      "penalty": "deprecated",
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    }
+  },
+  "tuned_dt": {
+    "archive_path": "outputs/milestone2/classification/tuning/20261208_184215_974878/decision_tree/pipeline.joblib",
+    "sha256": "668844803e9f1860a893be52ccdec967465b07141d3c2165c3fbcf6ddae1b32e",
+    "estimator": "DecisionTreeClassifier",
+    "fitted_parameters": {
+      "ccp_alpha": 0.0,
+      "class_weight": "balanced",
+      "criterion": "gini",
+      "max_depth": 10,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "random_state": 42,
+      "splitter": "best"
+    }
+  },
+  "baseline_lr": {
+    "archive_path": "outputs/milestone2/classification/baselines/20261208_181902_422603/logistic_regression/pipeline.joblib",
+    "sha256": "d78e119f6d28b89ded51608093633cd51477c3ad24f6f51e8781000e652b9027",
+    "estimator": "LogisticRegression",
+    "fitted_parameters": {
+      "C": 1.0,
+      "class_weight": null,
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": 0.0,
+      "max_iter": 2000,
+      "n_jobs": null,
+      "penalty": "deprecated",
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    }
+  },
+  "baseline_dt": {
+    "archive_path": "outputs/milestone2/classification/baselines/20261208_181902_422603/decision_tree/pipeline.joblib",
+    "sha256": "ae570476255faba7fe1fc2121277b061882fdc3633f46c79acf4690db932509b",
+    "estimator": "DecisionTreeClassifier",
+    "fitted_parameters": {
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": null,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "random_state": 42,
+      "splitter": "best"
+    }
+  },
+  "baseline_rf": {
+    "archive_path": "outputs/milestone2/classification/baselines/20261208_181902_422603/random_forest/pipeline.joblib",
+    "sha256": "933d01a8e44ad20cae2d40bf4d73f4683ec6e2b04f8fc9cacb419e9ca2ea4d44",
+    "estimator": "RandomForestClassifier",
+    "fitted_parameters": {
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": null,
+      "max_features": "sqrt",
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 100,
+      "n_jobs": 2,
+      "oob_score": false,
+      "random_state": 42,
+      "verbose": 0,
+      "warm_start": false
+    }
+  },
+  "lr_pca": {
+    "archive_path": "outputs/milestone2/dimensionality_reduction/gui_artifacts/LR_PCA.joblib",
+    "original_source_path": "models/reduced/LR_PCA.joblib",
+    "sha256": "fdeb4c3d09e259875c7c78995dda77d88876b45095f81c6c0ab25c8cdced1a63",
+    "estimator": "LogisticRegression",
+    "transformed_feature_count": 87,
+    "source": "Amr PCA/LDA handover"
+  },
+  "dt_pca": {
+    "archive_path": "outputs/milestone2/dimensionality_reduction/gui_artifacts/DT_PCA.joblib",
+    "original_source_path": "models/reduced/DT_PCA.joblib",
+    "sha256": "c0f54637ba86f4381f0f66d134385a670e0b3ea517a0c0ed142456d3d6ff68f4",
+    "estimator": "DecisionTreeClassifier",
+    "transformed_feature_count": 87,
+    "source": "Amr PCA/LDA handover"
+  },
+  "lr_lda": {
+    "archive_path": "outputs/milestone2/dimensionality_reduction/gui_artifacts/LR_LDA.joblib",
+    "original_source_path": "models/reduced/LR_LDA.joblib",
+    "sha256": "0fc79104d72c38a62dbed1bf4ac55ec231c5137732b68ec8e9c568f1a866ed09",
+    "estimator": "LogisticRegression",
+    "transformed_feature_count": 1,
+    "source": "Amr PCA/LDA handover"
+  }
+}

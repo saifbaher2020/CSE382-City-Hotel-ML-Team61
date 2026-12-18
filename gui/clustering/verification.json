@@ -1,0 +1,54 @@
+{
+  "environment_original_clustering_machine": {
+    "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+    "packages": {
+      "numpy": "2.5.4",
+      "pandas": "3.1.0",
+      "joblib": "1.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "threadpoolctl": "3.7.0"
+    }
+  },
+  "environment_shared_classification_lock_tested": {
+    "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "3.1.2",
+      "joblib": "1.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.17.1",
+      "threadpoolctl": "3.8.0"
+    }
+  },
+  "new_booking_raw": {
+    "LeadTime": 7.0,
+    "StaysInWeekendNights": 0.0,
+    "StaysInWeekNights": 2.0,
+    "Adults": 1.0,
+    "Children": 0.0,
+    "Babies": 0.0,
+    "Meal": "HB       ",
+    "ReservedRoomType": "A               "
+  },
+  "KMeans_assignment": 2,
+  "GMM_assignment": 3,
+  "GMM_probabilities": [
+    1.2937841996979564e-06,
+    5.2024858927038265e-08,
+    3.675709565857938e-19,
+    0.9999986541909408
+  ],
+  "GMM_probabilities_sum": 0.9999999999999994,
+  "Ward_dict_keys": [
+    "preprocessor",
+    "model",
+    "sample_original_indices",
+    "features",
+    "native_prediction_for_new_rows"
+  ],
+  "Ward_has_native_new_row_prediction": false,
+  "training_performed": false,
+  "missing_required_files": [],
+  "compatibility_notes": "Selected KMeans/GMM and Ward artifact loaded with two tested Python 3.13.7 environments, including the exact classification lock versions. Native Ward out-of-sample prediction is unavailable."
+}

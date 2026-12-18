@@ -1,0 +1,205 @@
+{
+  "input_feature_count": 18,
+  "input_features": [
+    {
+      "name": "LeadTime",
+      "dtype": "int64",
+      "nullable_in_training_data": false
+    },
+    {
+      "name": "ArrivalDateYear",
+      "dtype": "int64",
+      "nullable_in_training_data": false
+    },
+    {
+      "name": "ArrivalDateMonth",
+      "dtype": "str",
+      "nullable_in_training_data": false,
+      "example_training_values": [
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December",
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June"
+      ],
+      "example_values_are_truncated": false
+    },
+    {
+      "name": "ArrivalDateWeekNumber",
+      "dtype": "int64",
+      "nullable_in_training_data": false
+    },
+    {
+      "name": "ArrivalDateDayOfMonth",
+      "dtype": "int64",
+      "nullable_in_training_data": false
+    },
+    {
+      "name": "StaysInWeekendNights",
+      "dtype": "int64",
+      "nullable_in_training_data": false
+    },
+    {
+      "name": "StaysInWeekNights",
+      "dtype": "int64",
+      "nullable_in_training_data": false
+    },
+    {
+      "name": "Adults",
+      "dtype": "int64",
+      "nullable_in_training_data": false
+    },
+    {
+      "name": "Children",
+      "dtype": "float64",
+      "nullable_in_training_data": true
+    },
+    {
+      "name": "Babies",
+      "dtype": "int64",
+      "nullable_in_training_data": false
+    },
+    {
+      "name": "Meal",
+      "dtype": "str",
+      "nullable_in_training_data": false,
+      "example_training_values": [
+        "HB       ",
+        "BB       ",
+        "SC       ",
+        "FB       "
+      ],
+      "example_values_are_truncated": false
+    },
+    {
+      "name": "Country",
+      "dtype": "str",
+      "nullable_in_training_data": true,
+      "example_training_values": [
+        "PRT",
+        "ITA",
+        "ESP",
+        "DEU",
+        "FRA",
+        "GBR",
+        "ROU",
+        "SWE",
+        "AUT",
+        "AGO",
+        "BEL",
+        "CHE",
+        "NOR",
+        "ISR",
+        "RUS",
+        "IRL",
+        "POL",
+        "USA",
+        "BRA",
+        "NLD"
+      ],
+      "example_values_are_truncated": true
+    },
+    {
+      "name": "MarketSegment",
+      "dtype": "str",
+      "nullable_in_training_data": false,
+      "example_training_values": [
+        "Offline TA/TO",
+        "Online TA",
+        "Groups",
+        "Complementary",
+        "Direct",
+        "Corporate",
+        "Undefined",
+        "Aviation"
+      ],
+      "example_values_are_truncated": false
+    },
+    {
+      "name": "DistributionChannel",
+      "dtype": "str",
+      "nullable_in_training_data": false,
+      "example_training_values": [
+        "TA/TO",
+        "Direct",
+        "Undefined",
+        "Corporate",
+        "GDS"
+      ],
+      "example_values_are_truncated": false
+    },
+    {
+      "name": "ReservedRoomType",
+      "dtype": "str",
+      "nullable_in_training_data": false,
+      "example_training_values": [
+        "A               ",
+        "B               ",
+        "D               ",
+        "E               ",
+        "F               ",
+        "C               ",
+        "G               "
+      ],
+      "example_values_are_truncated": false
+    },
+    {
+      "name": "CustomerType",
+      "dtype": "str",
+      "nullable_in_training_data": false,
+      "example_training_values": [
+        "Transient",
+        "Transient-Party",
+        "Contract",
+        "Group"
+      ],
+      "example_values_are_truncated": false
+    },
+    {
+      "name": "HasCompany",
+      "dtype": "int64",
+      "nullable_in_training_data": false
+    },
+    {
+      "name": "AgentCategory",
+      "dtype": "object",
+      "nullable_in_training_data": false,
+      "example_training_values": [
+        "6",
+        "9",
+        "8",
+        "1",
+        "11",
+        "7",
+        "13",
+        "NoAgent",
+        "27",
+        "22",
+        "17",
+        "14",
+        "10",
+        "28",
+        "42",
+        "15",
+        "3",
+        "20",
+        "19",
+        "40"
+      ],
+      "example_values_are_truncated": true
+    }
+  ],
+  "target": "IsCanceled",
+  "prediction_classes": {
+    "0": "Not canceled",
+    "1": "Canceled"
+  },
+  "input_note": "Provide the original 18 columns in a pandas DataFrame. The saved pipeline performs preprocessing and dimensionality reduction automatically."
+}

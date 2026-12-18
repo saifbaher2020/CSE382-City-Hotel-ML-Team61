@@ -158,3 +158,37 @@ are preserved as evidence, not fresh-run configurations.
 See [Local artifact instructions](../../artifacts/regression/README.md).
 
 Trained model binaries are excluded from Git.
+
+
+## Current GUI Regression Configuration
+
+The existing regenerate_regression_models.py script
+reproduces the historical regression configurations.
+
+Its Random Forest retains ADR 5400 and uses median
+tree aggregation. It does not reproduce the current
+GUI Random Forest.
+
+The current GUI Random Forest:
+
+- Uses the original ADR target.
+- Excludes ADR 5400 from training only.
+- Uses standard mean aggregation.
+- Uses 56,353 training bookings.
+- Achieves validation MAE of 7.609267.
+
+The selected configuration is recorded in:
+
+outputs/milestone2/regression/robustness/target_treatment/exclude_5400/config.json
+
+The original experiment is implemented in:
+
+src/experiments/regression_robustness/shared/target_treatment_experiment.py
+
+The GUI loads the original verified fitted pipeline
+from the exclude_5400 directory.
+
+Exact fresh-training reproducibility of this current
+configuration has not been independently verified.
+
+Current regression inference verification: 51/51 passed.

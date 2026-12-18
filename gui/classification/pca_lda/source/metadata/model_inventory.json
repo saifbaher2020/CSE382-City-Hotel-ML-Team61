@@ -1,0 +1,75 @@
+[
+  {
+    "model_file": "LR_PCA.joblib",
+    "transformed_feature_count": 87,
+    "pipeline_steps": {
+      "preprocessor": "ColumnTransformer",
+      "reducer": "PCA",
+      "model": "LogisticRegression"
+    },
+    "checked_parameters": {
+      "C": 0.1,
+      "class_weight": "balanced",
+      "max_iter": 2000,
+      "random_state": 42
+    }
+  },
+  {
+    "model_file": "DT_PCA.joblib",
+    "transformed_feature_count": 87,
+    "pipeline_steps": {
+      "preprocessor": "ColumnTransformer",
+      "reducer": "PCA",
+      "model": "DecisionTreeClassifier"
+    },
+    "checked_parameters": {
+      "max_depth": 10,
+      "min_samples_leaf": 1,
+      "class_weight": "balanced",
+      "random_state": 42
+    }
+  },
+  {
+    "model_file": "LR_LDA.joblib",
+    "transformed_feature_count": 1,
+    "pipeline_steps": {
+      "preprocessor": "ColumnTransformer",
+      "reducer": "LinearDiscriminantAnalysis",
+      "model": "LogisticRegression"
+    },
+    "checked_parameters": {
+      "C": 0.1,
+      "class_weight": "balanced",
+      "max_iter": 2000,
+      "random_state": 42
+    }
+  },
+  {
+    "model_file": "LR_Original_Tuned.joblib",
+    "transformed_feature_count": 416,
+    "pipeline_steps": {
+      "preprocessor": "ColumnTransformer",
+      "model": "LogisticRegression"
+    },
+    "checked_parameters": {
+      "C": 0.1,
+      "class_weight": "balanced",
+      "max_iter": 2000,
+      "random_state": 42
+    }
+  },
+  {
+    "model_file": "DT_Original_Tuned.joblib",
+    "transformed_feature_count": 416,
+    "pipeline_steps": {
+      "preprocessor": "ColumnTransformer",
+      "model": "DecisionTreeClassifier"
+    },
+    "checked_parameters": {
+      "max_depth": 10,
+      "min_samples_leaf": 1,
+      "class_weight": "balanced",
+      "random_state": 42
+    }
+  }
+]

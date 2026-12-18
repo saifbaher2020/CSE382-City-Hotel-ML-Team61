@@ -1,0 +1,28 @@
+{
+  "raw_required_fields": [
+    "LeadTime",
+    "StaysInWeekendNights",
+    "StaysInWeekNights",
+    "Adults",
+    "Children",
+    "Babies",
+    "Meal",
+    "ReservedRoomType"
+  ],
+  "KMeans_labels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "GMM_labels": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "GMM_membership": "four probabilities in cluster-ID order, sum 1"
+}

@@ -1,0 +1,7 @@
+Python: 3.11.15
+NumPy: 2.4.6
+Pandas: 3.1.2
+Scikit-learn: 1.9.1
+SciPy: 1.17.1
+Joblib: 1.6.0
+Threadpoolctl: 3.8.0

@@ -186,11 +186,11 @@ The repository incorporates existing Team 61 implementations and archived experi
 
 - Agent and company information must be available at the intended prediction time. This assumption has not been independently verified.
 - The reported supervised metrics were used during development and model selection.
-- End-to-end execution of the newly integrated repository is pending verification.
+- Integrated backend and GUI verification passed using restored local model artifacts.
 
 ## Milestone 2
 
-Planned development includes:
+Milestone 2 development includes:
 
 - Additional regression, classification, and clustering algorithms.
 - Hyperparameter optimization.
@@ -200,10 +200,10 @@ Planned development includes:
 
 ## Project Status
 
-Milestone 1 implementation and post-baseline optimization are being integrated into the shared repository. Milestone 2 development is in progress.
+Milestones 1 and 2 are integrated locally, including the unified prediction application.
 
 
-## Milestone 2 - Regression Implementation
+## Milestone 2 - Historical Regression Implementation
 
 The individual regression implementation includes:
 
@@ -221,7 +221,7 @@ The individual regression implementation includes:
 | Random Forest | 6.5462 | 7.6046 |
 | XGBoost | 7.3440 | 8.2101 |
 
-Regression inference verification: 49/49 checks passed.
+Historical regression inference verification: 49/49 checks passed.
 
 Full instructions: [Regression workflow](src/regression/README.md)
 
@@ -255,6 +255,94 @@ Experimental evidence: [Dimensionality reduction outputs](outputs/milestone2/dim
 
 Fitted pipelines are generated locally in
 `outputs/milestone2/dimensionality_reduction/gui_artifacts/` and excluded from Git.
-Saved-model validation passes; full retraining reproducibility and prediction
-application integration have not been verified. These are development results;
+Saved-model validation and prediction application integration passed. Full retraining reproducibility has not been verified. These are development results;
 the final test set is not evaluated by this workflow.
+
+## Sasha Grand GUI
+
+A unified Streamlit application for hotel booking prediction
+and experimental analysis.
+
+### Features
+
+- Three regression models for ADR prediction.
+- Nine classification models for cancellation prediction.
+- MiniBatch K-Means and GMM for booking segmentation.
+- Agglomerative clustering analysis.
+- PCA and LDA comparisons.
+- Dataset analysis and model evaluation.
+
+### Installation
+
+Use Python 3.12 from the repository root.
+
+    python -m venv .venv
+    .venv/Scripts/Activate.ps1
+    python -m pip install -r requirements.txt
+
+### Model artifacts
+
+Restore the fitted model pipelines to their expected
+repository-relative locations before launching.
+
+Trained model binaries are intentionally excluded from Git.
+
+Artifact references:
+
+- gui/classification/model_inventory.json
+- gui/clustering/model_inventory.json
+- src/inference/regression_predictor.py
+- src/inference/unified_predictor.py
+
+### Launch
+
+    python -m streamlit run gui/streamlit_app.py
+
+### Selected models
+
+| Task | Selected model |
+|---|---|
+| Regression | XGBoost Pseudo-Huber 20 |
+| Classification | Tuned Random Forest |
+| Clustering | MiniBatch K-Means, K=7 |
+| Hierarchical analysis | Ward, K=4 |
+
+The current regression selection uses grouped cross-validation
+and post-test robustness development. It does not represent
+a new independent test result.
+
+Agglomerative clustering is available for analysis only.
+
+### Verification
+
+    python tests/test_regression_inference.py
+    python tests/test_dimensionality_reduction.py
+    python tests/test_unified_predictor.py
+
+Integration verification completed successfully:
+
+- 51 regression inference checks.
+- 100 unified backend checks.
+- 3 dimensionality reduction validation checks.
+- 12 artifact integrity checks.
+- 14 live model options verified.
+
+No additional training was performed during integration.
+
+### Current Regression Comparison
+
+| Model | Validation MAE | Validation RMSE | R2 | Grouped CV MAE |
+|---|---:|---:|---:|---:|
+| Linear Regression | 14.3542 | 21.0118 | 0.6882 | 14.5765 |
+| Random Forest | 7.6093 | 13.5554 | 0.8702 | 8.4546 |
+| XGBoost | 7.3440 | 13.2781 | 0.8755 | 8.2101 |
+
+The current Random Forest uses the raw ADR target,
+excludes the training ADR outlier of 5400, and uses
+standard mean aggregation.
+
+XGBoost Pseudo-Huber 20 is selected using grouped CV MAE.
+
+These are development results, not new independent
+test results. Historical results remain available
+for experimental traceability.

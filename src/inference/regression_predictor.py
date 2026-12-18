@@ -6,7 +6,6 @@ import joblib
 import numpy as np
 import pandas as pd
 
-from joblib import Parallel, delayed
 
 # Bnesta5dem nafs preprocessing el training
 
@@ -36,9 +35,10 @@ BASE = (
 
 MODEL_PATHS = {
     "random_forest": (
-        BASE / "tuning"
-        / "random_forest"
-        / "rf_optuna_pipeline.joblib"
+        BASE / "robustness"
+        / "target_treatment"
+        / "exclude_5400"
+        / "pipeline.joblib"
     ),
 
     "xgboost": (
@@ -93,6 +93,8 @@ class RegressionPredictor:
         ]
 
         if model_name == "random_forest":
+
+            self.model.set_params(n_jobs=n_jobs)
 
             assert len(
                 self.model.estimators_
@@ -226,43 +228,12 @@ class RegressionPredictor:
 
 
     # ======================================
-    # 4. MEDIAN RANDOM FOREST
+    # 4. RANDOM FOREST WITHOUT ADR 5400
     # ======================================
 
     def _predict_random_forest(self, X):
 
-        prepared = self.pipeline.named_steps[
-            "preprocessor"
-        ].transform(X)
-
-        trees = self.model.estimators_
-
-        # Sequential asra3 fel small batches
-
-        if len(X) <= 100:
-
-            predictions = [
-                tree.predict(prepared)
-                for tree in trees
-            ]
-
-        else:
-
-            # Parallel asra3 fel large batches
-
-            predictions = Parallel(
-                n_jobs=self.n_jobs,
-                prefer="threads",
-                require="sharedmem",
-            )(
-                delayed(tree.predict)(prepared)
-                for tree in trees
-            )
-
-        return np.median(
-            np.column_stack(predictions),
-            axis=1,
-        )
+        return self.pipeline.predict(X)
 
 
     # ======================================

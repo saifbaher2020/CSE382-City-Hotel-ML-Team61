@@ -1,0 +1,1 @@
+"""Sasha Grand presentation assets."""

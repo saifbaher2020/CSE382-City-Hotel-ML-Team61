@@ -229,3 +229,32 @@ Experimental evidence: outputs/milestone2/regression/
 
 The revised test assessment is not an independent confirmation
 because robustness improvements followed the original test assessment.
+
+## Milestone 2 - Dimensionality Reduction (PCA and LDA)
+
+The dimensionality reduction implementation compares Logistic Regression with
+original features, PCA and LDA, and Decision Tree with original features and PCA
+for City Hotel booking cancellation prediction. The existing training/validation
+split and five grouped cross-validation folds are preserved.
+
+PCA retains 99% explained variance in 87 components, selected using the
+one-standard-error rule. Binary-class LDA retains one component, compared with
+416 preprocessed features in the original representation.
+
+| Configuration | Validation F1 | Mean CV F1 |
+|---|---:|---:|
+| Logistic Regression | 0.7282 | 0.7151 |
+| Logistic Regression + PCA | 0.7226 | 0.7132 |
+| Logistic Regression + LDA | 0.7272 | 0.7132 |
+| Decision Tree | 0.7489 | 0.7471 |
+| Decision Tree + PCA | 0.7085 | 0.6846 |
+
+Full instructions: [PCA and LDA workflow](src/dimensionality_reduction/README.md)
+
+Experimental evidence: [Dimensionality reduction outputs](outputs/milestone2/dimensionality_reduction/)
+
+Fitted pipelines are generated locally in
+`outputs/milestone2/dimensionality_reduction/gui_artifacts/` and excluded from Git.
+Saved-model validation passes; full retraining reproducibility and prediction
+application integration have not been verified. These are development results;
+the final test set is not evaluated by this workflow.

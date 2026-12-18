@@ -1,0 +1,5 @@
+{
+  "variance_threshold": 0.99,
+  "components": 87,
+  "cv_f1": 0.7132477894184281
+}

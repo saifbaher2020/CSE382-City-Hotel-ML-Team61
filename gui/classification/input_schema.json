@@ -1,0 +1,50 @@
+{
+  "raw_required_fields": [
+    "LeadTime",
+    "ArrivalDateYear",
+    "ArrivalDateMonth",
+    "ArrivalDateWeekNumber",
+    "ArrivalDateDayOfMonth",
+    "StaysInWeekendNights",
+    "StaysInWeekNights",
+    "Adults",
+    "Children",
+    "Babies",
+    "Meal",
+    "Country",
+    "MarketSegment",
+    "DistributionChannel",
+    "ReservedRoomType",
+    "CustomerType",
+    "Agent",
+    "Company"
+  ],
+  "prepared_model_fields": [
+    "LeadTime",
+    "ArrivalDateYear",
+    "ArrivalDateMonth",
+    "ArrivalDateWeekNumber",
+    "ArrivalDateDayOfMonth",
+    "StaysInWeekendNights",
+    "StaysInWeekNights",
+    "Adults",
+    "Children",
+    "Babies",
+    "Meal",
+    "Country",
+    "MarketSegment",
+    "DistributionChannel",
+    "ReservedRoomType",
+    "CustomerType",
+    "HasCompany",
+    "AgentCategory"
+  ],
+  "target": "IsCanceled",
+  "threshold": 0.5,
+  "outputs": {
+    "IsCanceled": "integer 0 or 1",
+    "CancellationProbability": "float 0..1 for class 1",
+    "Label": "Not canceled or Canceled"
+  },
+  "raw_agent_company_rules": "Agent and Company required; digits or missing markers; prepares AgentCategory and HasCompany"
+}

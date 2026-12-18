@@ -1,0 +1,51 @@
+{
+  "kmeans": {
+    "archive_path": "outputs/milestone2/clustering/verified_final/minibatch_kmeans/selected_pipeline.joblib",
+    "sha256": "3df71e3d8f1934fbe79648d0e8e3f47befda06a63ec4d39809c4404a24f718cc",
+    "artifact_type": "Pipeline",
+    "model_type": "MiniBatchKMeans",
+    "model_parameters": {
+      "batch_size": 1024,
+      "compute_labels": true,
+      "init": "k-means++",
+      "init_size": null,
+      "max_iter": 100,
+      "max_no_improvement": 10,
+      "n_clusters": 7,
+      "n_init": 10,
+      "random_state": 42,
+      "reassignment_ratio": 0.01,
+      "tol": 0.0,
+      "verbose": 0
+    }
+  },
+  "gmm": {
+    "archive_path": "outputs/milestone2/clustering/verified_final/gmm/selected_pipeline.joblib",
+    "sha256": "4b499e5d25da39dbf2507182f442d9c5a442ee1f1c9b0e5a8b832b6b96d0511a",
+    "artifact_type": "Pipeline",
+    "model_type": "GaussianMixture",
+    "model_parameters": {
+      "covariance_type": "spherical",
+      "init_params": "kmeans",
+      "max_iter": 200,
+      "means_init": null,
+      "n_components": 4,
+      "n_init": 5,
+      "precisions_init": null,
+      "random_state": 42,
+      "reg_covar": 1e-06,
+      "tol": 0.001,
+      "verbose": 0,
+      "verbose_interval": 10,
+      "warm_start": false,
+      "weights_init": null
+    }
+  },
+  "ward_k3": {
+    "archive_path": "outputs/milestone2/clustering/verified_final/agglomerative/final_candidates/ward_k3/artifacts.joblib",
+    "sha256": "0500d5d692147cb6b11701bc79618f4a4edf3e2e443726de4d80d80509646d70",
+    "artifact_type": "dict",
+    "model_type": null,
+    "model_parameters": null
+  }
+}

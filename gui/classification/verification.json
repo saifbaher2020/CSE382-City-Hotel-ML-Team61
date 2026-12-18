@@ -1,0 +1,96 @@
+{
+  "python_and_packages_tested": {
+    "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "3.1.2",
+      "joblib": "1.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.17.1",
+      "threadpoolctl": "3.8.0"
+    }
+  },
+  "selected_sha_verified": true,
+  "new_booking_raw": {
+    "LeadTime": 7.0,
+    "ArrivalDateYear": 2015.0,
+    "ArrivalDateMonth": "July",
+    "ArrivalDateWeekNumber": 27.0,
+    "ArrivalDateDayOfMonth": 1.0,
+    "StaysInWeekendNights": 0.0,
+    "StaysInWeekNights": 2.0,
+    "Adults": 1.0,
+    "Children": 0.0,
+    "Babies": 0.0,
+    "Meal": "HB       ",
+    "Country": "PRT",
+    "MarketSegment": "Offline TA/TO",
+    "DistributionChannel": "TA/TO",
+    "ReservedRoomType": "A               ",
+    "CustomerType": "Transient",
+    "Agent": "          6",
+    "Company": "       NULL"
+  },
+  "selected_output": {
+    "IsCanceled": 0,
+    "CancellationProbability": 0.3746003298051637,
+    "Label": "Not canceled"
+  },
+  "pipeline_predict": 0,
+  "pipeline_predict_proba": [
+    [
+      0.625399670194836,
+      0.3746003298051637
+    ]
+  ],
+  "optional_models_checked": {
+    "tuned_lr": {
+      "predict": 1,
+      "predict_proba": [
+        [
+          0.30039568739976974,
+          0.6996043126002303
+        ]
+      ]
+    },
+    "tuned_dt": {
+      "predict": 0,
+      "predict_proba": [
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    "baseline_lr": {
+      "predict": 1,
+      "predict_proba": [
+        [
+          0.35959885261689706,
+          0.6404011473831029
+        ]
+      ]
+    },
+    "baseline_dt": {
+      "predict": 0,
+      "predict_proba": [
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    "baseline_rf": {
+      "predict": 0,
+      "predict_proba": [
+        [
+          0.91,
+          0.09
+        ]
+      ]
+    }
+  },
+  "training_performed": false,
+  "missing_required_files": [],
+  "compatibility_notes": "All included models loaded and predicted in the tested Python 3.13.7 environment. Original build-time complete package locks for historical binaries are not independently documented."
+}

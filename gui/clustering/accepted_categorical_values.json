@@ -1,0 +1,25 @@
+{
+  "step": "encoder",
+  "columns": [
+    "Meal",
+    "ReservedRoomType"
+  ],
+  "handle_unknown": "ignore",
+  "categories": {
+    "Meal": [
+      "BB       ",
+      "FB       ",
+      "HB       ",
+      "SC       "
+    ],
+    "ReservedRoomType": [
+      "A               ",
+      "B               ",
+      "C               ",
+      "D               ",
+      "E               ",
+      "F               ",
+      "G               "
+    ]
+  }
+}

@@ -50,3 +50,6 @@ Thumbs.db
 /*_output.txt
 /*_audit.txt
 /*_inventory.txt
+
+# Local backup files
+*.bak

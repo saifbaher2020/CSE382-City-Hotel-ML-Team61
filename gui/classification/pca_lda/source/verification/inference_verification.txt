@@ -1,0 +1,26 @@
+LR_PCA.joblib: PASS
+Transformed shape: (5, 87)
+Predictions: [1, 1, 0, 0, 1]
+Cancellation probabilities: [0.8461393407472891, 0.9058413490707373, 0.447915960924099, 0.15128876143398115, 0.825781556234114]
+
+DT_PCA.joblib: PASS
+Transformed shape: (5, 87)
+Predictions: [1, 1, 0, 0, 1]
+Cancellation probabilities: [1.0, 0.6066788761650821, 0.47554942898088454, 0.47554942898088454, 0.8805334796792886]
+
+LR_LDA.joblib: PASS
+Transformed shape: (5, 1)
+Predictions: [1, 1, 0, 0, 1]
+Cancellation probabilities: [0.8552763310590275, 0.9128671985286929, 0.40104847818325257, 0.17111099856126477, 0.850443575326982]
+
+LR_Original_Tuned.joblib: PASS
+Transformed shape: (5, 416)
+Predictions: [1, 1, 0, 0, 1]
+Cancellation probabilities: [0.8302403752627834, 0.897685401022912, 0.39259329155743944, 0.14249154100250425, 0.7951831175058979]
+
+DT_Original_Tuned.joblib: PASS
+Transformed shape: (5, 416)
+Predictions: [1, 1, 0, 1, 1]
+Cancellation probabilities: [1.0, 1.0, 0.2973057269793272, 0.9512780611494887, 0.5485360261907879]
+
+ALL FIVE SAVED PIPELINES PASSED INFERENCE CHECKS.

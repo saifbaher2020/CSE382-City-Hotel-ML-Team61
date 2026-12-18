@@ -1,0 +1,52 @@
+Check,Status
+linear: correct prediction count,PASS
+linear: finite predictions,PASS
+linear: nonnegative predictions,PASS
+linear: reference MAE reproduced,PASS
+Linear: single prediction consistency,PASS
+random_forest: feature preparation matches,PASS
+random_forest: correct prediction count,PASS
+random_forest: finite predictions,PASS
+random_forest: nonnegative predictions,PASS
+random_forest: reference MAE reproduced,PASS
+RF: saved validation predictions reproduced,PASS
+random_forest: single prediction returns float,PASS
+random_forest: single prediction consistency,PASS
+random_forest: batch 100 consistency,PASS
+random_forest: batch 1000 consistency,PASS
+random_forest: column order independence,PASS
+random_forest: missing feature rejected,PASS
+random_forest: negative guest count rejected,PASS
+random_forest: fractional count rejected,PASS
+random_forest: zero guests rejected,PASS
+random_forest: zero nights rejected,PASS
+random_forest: invalid Agent ID rejected,PASS
+random_forest: empty input rejected,PASS
+random_forest: multiple bookings rejected by predict_one,PASS
+random_forest: unseen Agent handled,PASS
+random_forest: missing Agent handled,PASS
+RF: mean aggregation verified,PASS
+xgboost: feature preparation matches,PASS
+xgboost: correct prediction count,PASS
+xgboost: finite predictions,PASS
+xgboost: nonnegative predictions,PASS
+xgboost: reference MAE reproduced,PASS
+xgboost: single prediction returns float,PASS
+xgboost: single prediction consistency,PASS
+xgboost: batch 100 consistency,PASS
+xgboost: batch 1000 consistency,PASS
+xgboost: column order independence,PASS
+xgboost: missing feature rejected,PASS
+xgboost: negative guest count rejected,PASS
+xgboost: fractional count rejected,PASS
+xgboost: zero guests rejected,PASS
+xgboost: zero nights rejected,PASS
+xgboost: invalid Agent ID rejected,PASS
+xgboost: empty input rejected,PASS
+xgboost: multiple bookings rejected by predict_one,PASS
+xgboost: unseen Agent handled,PASS
+xgboost: missing Agent handled,PASS
+linear: original artifact unchanged,PASS
+random_forest: original artifact unchanged,PASS
+historical_random_forest: original artifact unchanged,PASS
+xgboost: original artifact unchanged,PASS

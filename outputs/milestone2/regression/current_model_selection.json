@@ -1,0 +1,18 @@
+{
+  "PrimaryModel": "XGBoost Pseudo-Huber 20",
+  "ModelID": "xgboost",
+  "SelectionMetric": "Grouped CV MAE",
+  "CVMAE": 8.210139092872685,
+  "CVRMSE": 22.38875106738167,
+  "CVR2": 0.744848946015325,
+  "ValidationMAE": 7.343975,
+  "ValidationRMSE": 13.278119,
+  "ValidationR2": 0.875477,
+  "MatchedCVFolds": 5,
+  "MatchedEvaluationRows": 56354,
+  "HistoricalSelectionPreserved": true,
+  "AdditionalTrainingPerformed": false,
+  "NewTestInferencePerformed": false,
+  "IndependentTestClaim": false,
+  "Scope": "Post-test development model selection"
+}

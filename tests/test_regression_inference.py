@@ -33,7 +33,7 @@ from optimized_pipeline import (
 
 BASE = ROOT / "outputs/milestone2/regression"
 
-OUT = BASE / "final_comparison/inference_verification"
+OUT = BASE / "final_comparison/inference_verification_outlier_excluded"
 
 OUT.mkdir(parents=True, exist_ok=True)
 
@@ -43,6 +43,10 @@ MODEL_PATHS = {
         / "linear_optuna_free_pipeline.joblib",
 
     "random_forest":
+        BASE / "robustness/target_treatment/exclude_5400"
+        / "pipeline.joblib",
+
+    "historical_random_forest":
         BASE / "tuning/random_forest"
         / "rf_optuna_pipeline.joblib",
 
@@ -53,7 +57,7 @@ MODEL_PATHS = {
 
 REFERENCE_MAE = {
     "linear": 14.354192041836543,
-    "random_forest": 6.546156900617303,
+    "random_forest": 7.60927,
     "xgboost": 7.3439752883611735,
 }
 
@@ -293,6 +297,34 @@ for name in ["random_forest", "xgboost"]:
 
     verify_metrics(name, predicted)
 
+    if name == "random_forest":
+
+        saved = pd.read_csv(
+            BASE / "robustness/target_treatment/exclude_5400"
+            / "validation_predictions.csv"
+        ).set_index("OriginalRowIndex", verify_integrity=True)
+
+        assert len(saved) == len(bookings)
+
+        saved = saved.loc[bookings.index]
+
+        np.testing.assert_allclose(
+            saved["ActualADR"],
+            vy.to_numpy(),
+            atol=1e-8,
+            rtol=1e-8
+        )
+
+        check(
+            "RF: saved validation predictions reproduced",
+            np.allclose(
+                predicted,
+                saved["PredictedADR"].to_numpy(),
+                atol=1e-6,
+                rtol=1e-6
+            )
+        )
+
     # Single booking prediction
 
     single = predictor.predict_one(
@@ -464,7 +496,7 @@ for name in ["random_forest", "xgboost"]:
     )
 
     # ======================================
-    # 7. VERIFY RF MEDIAN AGGREGATION
+    # 7. VERIFY STANDARD RF MEAN AGGREGATION
     # ======================================
 
     if name == "random_forest":
@@ -480,13 +512,13 @@ for name in ["random_forest", "xgboost"]:
             for tree in predictor.model.estimators_
         ])
 
-        expected = np.median(
+        expected = np.mean(
             tree_predictions,
             axis=1,
         )
 
         check(
-            "RF: median aggregation verified",
+            "RF: mean aggregation verified",
             np.allclose(
                 small,
                 expected,

@@ -346,3 +346,21 @@ XGBoost Pseudo-Huber 20 is selected using grouped CV MAE.
 These are development results, not new independent
 test results. Historical results remain available
 for experimental traceability.
+
+## Current Submission and Model Regeneration
+
+See [Model Regeneration Guide](docs/MODEL_REGENERATION.md)
+for the saved configurations and regeneration commands.
+
+Current deployed models:
+
+- Regression: XGBoost Pseudo-Huber 20 is the selected model.
+- Random Forest regression: raw ADR, training ADR 5400 excluded,
+  standard mean aggregation.
+- Classification: tuned Random Forest.
+- Clustering: MiniBatch K-Means K=7 and GMM K=4.
+- Agglomerative Ward K=4: analysis only.
+- PCA/LDA: three additional classification pipelines.
+
+Original fitted models are stored locally and excluded from Git.
+Fresh-training reproducibility has not yet been verified.

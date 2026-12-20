@@ -99,7 +99,10 @@ def booking_form(schema: dict, defaults: dict):
             weekend = st.number_input("Weekend nights", 0, 60, int(defaults["StaysInWeekendNights"]))
         with c:
             weekdays = st.number_input("Week nights", 0, 60, int(defaults["StaysInWeekNights"]))
-            adults = st.number_input("Adults", 0, 50, int(defaults["Adults"]))
+            adults = st.number_input(
+                "Adults", 1, 50, max(1, int(defaults["Adults"])),
+                help="At least one adult is required; children-only bookings are not supported.",
+            )
             children = st.number_input("Children", 0, 20, int(defaults["Children"]))
             babies = st.number_input("Babies", 0, 10, int(defaults["Babies"]))
 

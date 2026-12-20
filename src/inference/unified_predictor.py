@@ -197,6 +197,13 @@ class UnifiedPredictor:
                 "Booking must contain at least one guest."
             )
 
+        if clean["Adults"] < 1:
+
+            raise ValueError(
+                "At least one adult is required. "
+                "Children-only bookings are not supported."
+            )
+
         if nights < 1:
 
             raise ValueError(
